@@ -9,8 +9,8 @@ export default function Home() {
     <>
       <ClientHero />
       <DepartmentCards />
-      <ServicesCarousel />
       <About />
+      <ServicesCarousel />
       <ContactCta />
     </>
   );
