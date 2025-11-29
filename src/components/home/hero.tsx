@@ -10,7 +10,7 @@ export default function Hero() {
     <section className="relative h-screen w-full overflow-hidden">
       <div className="absolute inset-0 z-0">
         <LiquidEther
-          colors={['#0B1E3B', '#2D7FE3', '#FF6B6B', '#00B894']}
+          colors={['#0B1E3B', '#2D7FE3', '#FF6B6B']}
           mouseForce={20}
           cursorSize={100}
           isViscous={false}
