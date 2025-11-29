@@ -32,7 +32,6 @@ export default function Footer() {
             </div>
             <div className="flex flex-col gap-3">
               <h4 className="font-semibold">Departments</h4>
-              <Link href="/marketing" className="text-sm text-muted-foreground transition-colors hover:text-primary">XFUSE Marketing</Link>
               <Link href="/cveeez" className="text-sm text-muted-foreground transition-colors hover:text-primary">CVEEEZ</Link>
             </div>
              <div className="flex flex-col gap-3">
