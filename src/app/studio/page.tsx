@@ -17,7 +17,7 @@ export default function StudioPage() {
     <div className="flex flex-col items-center justify-center text-center">
       <AnimatedSection className="pt-24 md:pt-32">
         <div className="container mx-auto max-w-6xl text-center">
-          <Badge variant="outline" className="mb-4">XFUSE Studio</Badge>
+          <Badge variant="outline" className="mb-4">Sivex Studio</Badge>
           <h1 className="font-headline text-4xl font-bold md:text-6xl">Engineering Digital Excellence</h1>
           <p className="mx-auto mt-6 max-w-3xl text-lg text-muted-foreground">
             We build robust, scalable, and beautiful web experiences. From complex web applications to high-performance e-commerce stores, our engineering is built to last and designed to perform.
@@ -107,7 +107,7 @@ export default function StudioPage() {
         <div className="container mx-auto max-w-6xl text-center">
           <h2 className="font-headline text-3xl font-bold">Have a project in mind?</h2>
           <p className="mx-auto mt-4 max-w-xl text-lg text-muted-foreground">
-            Let's discuss how XFUSE Studio can bring your vision to life.
+            Let's discuss how Sivex Studio can bring your vision to life.
           </p>
           <Button asChild size="lg" className="mt-8">
             <Link href="/contact">Get in Touch</Link>

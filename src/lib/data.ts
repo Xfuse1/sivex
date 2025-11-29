@@ -9,12 +9,12 @@ export const navLinks = [
 
 export const departments = [
   {
-    name: 'XFUSE Studio',
+    name: 'Sivex Studio',
     description: 'High-end websites, web apps, automations, e-commerce, SEO, maintenance, and complex builds.',
     link: '/studio',
   },
   {
-    name: 'XFUSE Marketing',
+    name: 'Sivex Marketing',
     description: 'SMM, content creation, paid ads, market research, creative production, strategy, and customer journey optimization.',
     link: '/marketing',
   },
@@ -121,6 +121,6 @@ export const marketingTeam = [
 ];
 
 export const testimonials = [
-    { quote: "XFUSE Marketing transformed our online presence. Their strategic approach to content is second to none.", author: "CEO of Innovate Inc." },
+    { quote: "Sivex Marketing transformed our online presence. Their strategic approach to content is second to none.", author: "CEO of Innovate Inc." },
     { quote: "The customer journey map they developed gave us incredible insights. Highly recommended.", author: "Marketing Director at TechCorp" },
 ];

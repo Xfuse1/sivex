@@ -7,7 +7,7 @@ import Ballpit from '@/components/Ballpit';
 import { NextIntlClientProvider, useMessages } from 'next-intl';
 
 export const metadata: Metadata = {
-  title: 'Xfuse Unified',
+  title: 'Sivex Unified',
   description: 'We Build Digital Experiences That Grow Your Business.',
 };
 

@@ -5,23 +5,23 @@
     "services": "Services",
     "contact": "Contact",
     "cta": "Start a Project",
-    "whyXfuse": "Why XFuse?"
+    "whyXfuse": "Why Sivex?"
   },
   "hero": {
     "title": "We Build Digital Experiences That Grow Your Business.",
     "subtitle": "Unifying web development, marketing, and recruitment under one roof to create seamless, high-impact digital solutions."
   },
   "departments": {
-    "studioTitle": "XFUSE Studio",
+    "studioTitle": "Sivex Studio",
     "studioDescription": "High-end websites, web apps, automations, e-commerce, SEO, maintenance, and complex builds.",
-    "marketingTitle": "XFUSE Marketing",
+    "marketingTitle": "Sivex Marketing",
     "marketingDescription": "SMM, content creation, paid ads, market research, creative production, strategy, and customer journey optimization.",
     "cveeezTitle": "CVEEEZ",
     "cveeezDescription": "AI CV builder, job portal, recruitment services, e-commerce platform, and HR tools.",
     "learnMore": "Learn More"
   },
   "about": {
-    "badge": "About XFuse Group",
+    "badge": "About Sivex Group",
     "title": "Your Success Partner in the Digital World",
     "subtitle1": "We combine technology, creativity, and strategy to build digital solutions that drive real growth.",
     "missionTitle": "Our Mission",
@@ -32,7 +32,7 @@
     "teamText1": "A passionate team of developers, marketers, designers, and HR specialists united to build meaningful, impactful work."
   },
   "whyChooseUs": {
-    "title": "Why XFuse?",
+    "title": "Why Sivex?",
     "subtitle": "We don’t just build digital products – we build growth engines for your business.",
     "feature1": {
       "title": "Data-Driven Strategy",
@@ -62,8 +62,8 @@
   "services": {
     "title": "Our Services",
     "subtitle": "A complete suite of marketing, web, and career services tailored to your business.",
-    "studioTitle": "XFuse Studio (Web Development)",
-    "marketingTitle": "XFuse Marketing (Digital)",
+    "studioTitle": "Sivex Studio (Web Development)",
+    "marketingTitle": "Sivex Marketing (Digital)",
     "cveeezTitle": "CVEEEZ (Career & HR)",
     "webDev": {
       "title": "Website Design & Development",

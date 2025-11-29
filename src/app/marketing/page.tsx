@@ -15,7 +15,7 @@ export default function MarketingPage() {
     <div className="flex flex-col items-center justify-center text-center">
       <AnimatedSection className="pt-24 md:pt-32">
         <div className="container mx-auto max-w-6xl text-center">
-          <Badge variant="outline" className="mb-4">XFUSE Marketing</Badge>
+          <Badge variant="outline" className="mb-4">Sivex Marketing</Badge>
           <h1 className="font-headline text-4xl font-bold md:text-6xl">Creative Strategies, Measurable Growth</h1>
           <p className="mx-auto mt-6 max-w-3xl text-lg text-muted-foreground">
             We're not just a marketing agency; we're your growth partner. We combine data-driven insights with creative storytelling to build brands and drive results.
