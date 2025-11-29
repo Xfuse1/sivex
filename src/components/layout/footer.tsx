@@ -30,10 +30,6 @@ export default function Footer() {
                 </Link>
               ))}
             </div>
-            <div className="flex flex-col gap-3">
-              <h4 className="font-semibold">Departments</h4>
-              <Link href="/cveeez" className="text-sm text-muted-foreground transition-colors hover:text-primary">CVEEEZ</Link>
-            </div>
              <div className="flex flex-col gap-3">
               <h4 className="font-semibold">Contact</h4>
               <a href="mailto:hello@xfuse.com" className="flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-primary">
