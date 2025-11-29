@@ -21,7 +21,8 @@ export default function About() {
           Services.
         </p>
 
-        <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
+        {/* Centered Mission / Vision cards */}
+        <div className="grid grid-cols-1 gap-8 md:grid-cols-2 md:justify-items-center max-w-4xl mx-auto">
           <SpotlightCard spotlightColor="hsla(var(--primary) / 0.15)">
             <h3 className="mb-4 font-headline text-2xl font-bold">
               ⭐ Our Mission
@@ -48,7 +49,7 @@ export default function About() {
               To become the leading reference in transforming ideas into
               successful digital products through:
             </p>
-            <ul className="list-inside list-disc space-y-2 text-muted-foreground text-left">
+            <ul className="list-inside list-disc space-y-2 text-left text-muted-foreground">
               <li>Advanced technology</li>
               <li>Modern marketing strategies</li>
               <li>Intelligent recruitment solutions</li>
@@ -57,7 +58,8 @@ export default function About() {
           </SpotlightCard>
         </div>
 
-        <div className="mt-8">
+        {/* Centered Team card */}
+        <div className="mt-8 max-w-4xl mx-auto">
           <SpotlightCard>
             <div className="text-center">
               <h3 className="mb-4 font-headline text-2xl font-bold">
