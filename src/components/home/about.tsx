@@ -1,92 +1,142 @@
-import { AnimatedSection } from '@/components/shared/animated-section';
-import SpotlightCard from '../shared/SpotlightCard';
-import { Target, Eye, Users } from 'lucide-react';
+"use client";
+
+import Image from 'next/image';
+import { motion } from 'framer-motion';
+import { Target, Eye, Users, Award } from 'lucide-react';
 import { useTranslations } from 'next-intl';
+
+import { AnimatedSection } from '@/components/shared/animated-section';
+import { Badge } from '@/components/ui/badge';
+import { PlaceHolderImages } from '@/lib/placeholder-images';
+
+const cardVariants = {
+  offscreen: {
+    opacity: 0,
+    y: 30,
+  },
+  onscreen: (i: number) => ({
+    opacity: 1,
+    y: 0,
+    transition: {
+      type: "spring",
+      bounce: 0.3,
+      duration: 0.8,
+      delay: i * 0.15,
+    },
+  }),
+};
 
 export default function About() {
   const t = useTranslations('about');
+  const aboutImage = PlaceHolderImages.find(p => p.id === 'about-main');
+
+  const infoCards = [
+    {
+      icon: Target,
+      title: t('missionTitle'),
+      description: t('missionText1'),
+      color: "hsl(var(--primary-hsl))",
+    },
+    {
+      icon: Eye,
+      title: t('visionTitle'),
+      description: t('visionText1'),
+      color: "hsl(var(--accent-hsl))",
+    },
+    {
+      icon: Users,
+      title: t('teamTitle'),
+      description: t('teamText1'),
+      color: "hsl(var(--chart-3-hsl))",
+    }
+  ];
+
   return (
     <AnimatedSection>
-      <div className="container mx-auto max-w-5xl text-center">
-        <h2 className="mb-8 font-headline text-3xl font-bold md:text-4xl">
-          {t('title')}
-        </h2>
-
-        <p className="mb-6 text-lg text-muted-foreground md:text-xl">
-          {t('subtitle1')}
-        </p>
-
-        <p className="mb-12 text-lg text-muted-foreground">
-          {t('subtitle2')}
-        </p>
-
-        {/* Mission + Vision cards row, perfectly centered */}
-        <div className="mx-auto grid max-w-4xl grid-cols-1 gap-8 md:grid-cols-2 md:justify-items-center">
-          {/* Mission card */}
-          <SpotlightCard spotlightColor="hsla(var(--primary) / 0.15)">
-            <div className="flex flex-col items-center text-center">
-              <div className="mb-4 rounded-full bg-primary/10 p-3 text-primary">
-                <Target className="h-8 w-8" />
-              </div>
-              <h3 className="mb-4 font-headline text-2xl font-bold">
-                {t('missionTitle')}
-              </h3>
-              <p className="mb-4 text-muted-foreground">
-                {t('missionText1')}
-              </p>
-              <p className="mt-4 text-muted-foreground">
-                {t('missionText2')}{' '}
-                <strong className="text-foreground">
-                  {t('missionText3')}
-                </strong>{' '}
-                {t('missionText4')}
-              </p>
-            </div>
-          </SpotlightCard>
-
-          {/* Vision card */}
-          <SpotlightCard spotlightColor="hsla(var(--accent) / 0.1)">
-             <div className="flex flex-col items-center text-center">
-              <div className="mb-4 rounded-full bg-accent/10 p-3 text-accent">
-                <Eye className="h-8 w-8" />
-              </div>
-              <h3 className="mb-4 font-headline text-2xl font-bold">
-                {t('visionTitle')}
-              </h3>
-              <p className="mb-4 text-muted-foreground">
-                {t('visionText1')}
-              </p>
-              <ul className="list-inside list-disc space-y-2 text-left text-muted-foreground">
-                <li>{t('visionListItem1')}</li>
-                <li>{t('visionListItem2')}</li>
-                <li>{t('visionListItem3')}</li>
-                <li>{t('visionListItem4')}</li>
-              </ul>
-            </div>
-          </SpotlightCard>
+      <div className="container mx-auto max-w-6xl">
+        <div className="mb-12 text-center">
+          <Badge variant="outline">{t('badge')}</Badge>
+          <h2 className="mt-4 font-headline text-3xl font-bold md:text-4xl">
+            {t('title')}
+          </h2>
+          <p className="mx-auto mt-4 max-w-3xl text-lg text-muted-foreground">
+            {t('subtitle1')}
+          </p>
         </div>
 
-        {/* Team card, same centered width */}
-        <div className="mx-auto mt-8 max-w-4xl">
-          <SpotlightCard>
-            <div className="text-center">
-              <div className="mx-auto mb-4 flex w-fit rounded-full bg-secondary/50 p-3 text-foreground">
-                <Users className="h-8 w-8" />
-              </div>
-              <h3 className="mb-4 font-headline text-2xl font-bold">
-                {t('teamTitle')}
-              </h3>
-              <p className="mb-6 text-muted-foreground">
-                {t('teamText1')}
-              </p>
-              <p className="text-lg text-foreground">
-                {t('teamText2')}{' '}
-                <strong className="font-semibold">
-                  {t('teamText3')}
-                </strong>
-              </p>
+        <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2">
+          {/* Left Column - Image */}
+          <motion.div 
+            className="relative"
+            initial={{ opacity: 0, x: -50 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true, amount: 0.3 }}
+            transition={{ duration: 0.6, ease: 'easeOut' }}
+          >
+            <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl bg-card shadow-lg">
+              {aboutImage && (
+                <Image
+                  src={aboutImage.imageUrl}
+                  alt={aboutImage.description}
+                  fill
+                  className="object-cover transition-transform duration-500 group-hover:scale-105"
+                  data-ai-hint={aboutImage.imageHint}
+                />
+              )}
             </div>
-          </SpotlightCard>
+            <motion.div
+              initial={{ scale: 0.8, opacity: 0 }}
+              whileInView={{ scale: 1, opacity: 1 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5, delay: 0.4, ease: [0.22, 1, 0.36, 1]}}
+              className="absolute -bottom-6 -right-6"
+            >
+              <div
+                className="flex items-center gap-2 rounded-full border border-primary/20 bg-background/80 px-4 py-2 text-sm font-semibold text-foreground shadow-xl backdrop-blur-sm"
+                style={{
+                  boxShadow: '0 0 20px hsla(var(--primary-hsl), 0.3)',
+                }}
+              >
+                <Award className="h-5 w-5 text-primary" />
+                <span>+5 Years Experience</span>
+              </div>
+            </motion.div>
+          </motion.div>
+
+          {/* Right Column - Info Cards */}
+          <div className="flex flex-col gap-6">
+            {infoCards.map((card, i) => (
+              <motion.div
+                key={card.title}
+                custom={i}
+                initial="offscreen"
+                whileInView="onscreen"
+                viewport={{ once: true, amount: 0.5 }}
+                variants={cardVariants}
+              >
+                <motion.div
+                  className="group relative h-full rounded-2xl bg-card p-6 shadow-md transition-all duration-300"
+                   whileHover={{ 
+                    translateY: -4,
+                    boxShadow: `0 10px 20px -5px ${card.color.replace('hsl','hsla').replace(')',' / 0.2)')}`
+                  }}
+                >
+                  <div className="flex items-start gap-4">
+                    <div 
+                      className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-lg"
+                      style={{ backgroundColor: card.color.replace('hsl','hsla').replace(')',' / 0.1)') }}
+                    >
+                      <card.icon className="h-6 w-6" style={{ color: card.color }} />
+                    </div>
+                    <div>
+                      <h3 className="mb-2 font-headline text-xl font-bold">{card.title}</h3>
+                      <p className="text-muted-foreground">{card.description}</p>
+                    </div>
+                  </div>
+                </motion.div>
+              </motion.div>
+            ))}
+          </div>
         </div>
       </div>
     </AnimatedSection>

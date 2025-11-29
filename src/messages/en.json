@@ -20,24 +20,15 @@
     "learnMore": "Learn More"
   },
   "about": {
-    "title": "About XFuse Group",
-    "subtitle1": "At XFuse Group, we transform ideas into a fully integrated digital reality.",
-    "subtitle2": "We are a specialized group made up of three core divisions that work seamlessly together to deliver complete digital solutions: Web Development, Digital Marketing, and HR Tech & Recruitment Services.",
+    "badge": "About XFuse Group",
+    "title": "Your Success Partner in the Digital World",
+    "subtitle1": "We combine technology, creativity, and strategy to build digital solutions that drive real growth.",
     "missionTitle": "Our Mission",
-    "missionText1": "To create digital solutions that bring together: Quality, Speed, Scalability, and Real Results.",
-    "missionText2": "We don’t work as a service provider —",
-    "missionText3": "we work as your Success Partner.",
-    "missionText4": "We listen… analyze… innovate… then build a product designed to stand the test of time.",
+    "missionText1": "To create digital solutions that bring together: Quality, Speed, Scalability, and Real Results, acting as your success partner.",
     "visionTitle": "Our Vision",
-    "visionText1": "To become the leading reference in transforming ideas into successful digital products through:",
-    "visionListItem1": "Advanced technology",
-    "visionListItem2": "Modern marketing strategies",
-    "visionListItem3": "Intelligent recruitment solutions",
-    "visionListItem4": "A specialized team that works as a partner",
+    "visionText1": "To become the leading reference in transforming ideas into successful digital products through advanced tech and smart solutions.",
     "teamTitle": "Our Team",
-    "teamText1": "The XFuse team is composed of: Developers, Marketers, Content writers, Designers, Researchers, and HR specialists.",
-    "teamText2": "We are united by one passion:",
-    "teamText3": "Building meaningful work that delivers real results and lasting impact."
+    "teamText1": "A passionate team of developers, marketers, designers, and HR specialists united to build meaningful, impactful work."
   },
   "whyChooseUs": {
     "title": "Why XFuse?",
