@@ -4,23 +4,23 @@ import SpotlightCard from '../shared/SpotlightCard';
 export default function About() {
   return (
     <AnimatedSection>
-      <div className="container max-w-5xl text-left">
-        <h2 className="mb-8 text-center font-headline text-3xl font-bold md:text-4xl">
+      <div className="container max-w-5xl text-center">
+        <h2 className="mb-8 font-headline text-3xl font-bold md:text-4xl">
           About XFuse Group
         </h2>
 
-        <p className="mb-6 text-center text-lg text-muted-foreground md:text-xl">
+        <p className="mb-6 text-lg text-muted-foreground md:text-xl">
           At XFuse Group, we transform ideas into a fully integrated digital
           reality.
         </p>
-        <p className="mb-12 text-center text-lg text-muted-foreground">
+        <p className="mb-12 text-lg text-muted-foreground">
           We are a specialized group made up of three core divisions that work
           seamlessly together to deliver complete digital solutions: Web
           Development, Digital Marketing, and HR Tech &amp; Recruitment
           Services.
         </p>
 
-        <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
+        <div className="grid grid-cols-1 gap-8 text-left md:grid-cols-2">
           <SpotlightCard spotlightColor="hsla(var(--primary) / 0.15)">
             <h3 className="mb-4 font-headline text-2xl font-bold">
               ⭐ Our Mission
@@ -53,7 +53,7 @@ export default function About() {
           </SpotlightCard>
         </div>
 
-        <div className="mt-8">
+        <div className="mt-8 text-left">
             <SpotlightCard>
                 <div className="text-center">
                     <h3 className="mb-4 font-headline text-2xl font-bold">
