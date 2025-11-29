@@ -116,3 +116,62 @@
   cursor: pointer;
   font-size: 0.9rem;
 }
+
+/* Mobile overrides */
+@media (max-width: 767px) {
+  .icon-cards {
+    width: 100%;
+    height: auto;
+    max-height: none;
+    perspective: none;
+  }
+
+  .icon-cards__content {
+    position: relative;
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    width: 100%;
+    height: auto;
+    transform-style: flat;
+    transform: none;
+    animation: none;
+    padding: 1rem 0;
+    scrollbar-width: none; /* Firefox */
+  }
+
+  .icon-cards__content::-webkit-scrollbar {
+    display: none; /* Safari and Chrome */
+  }
+
+  .icon-cards__item {
+    position: relative;
+    width: 85vw;
+    min-width: 85vw;
+    height: auto;
+    scroll-snap-align: center;
+    transform: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  }
+  
+  .icon-cards__item:not(:last-child) {
+    margin-right: 16px;
+  }
+  
+  .icon-cards__item:first-child {
+      margin-left: calc((100vw - 85vw) / 2);
+  }
+  .icon-cards__item:last-child {
+      margin-right: calc((100vw - 85vw) / 2);
+  }
+
+  .service-card-inner {
+    padding: 1.25rem;
+  }
+  .service-card-inner h3 {
+    font-size: 1.1rem;
+  }
+  .service-card-inner p {
+    font-size: 0.85rem;
+  }
+}

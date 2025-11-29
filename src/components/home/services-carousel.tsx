@@ -1,45 +1,54 @@
 "use client";
 
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import { services } from '@/lib/data';
 import { AnimatedSection } from '../shared/animated-section';
 import './services-carousel.css';
 import { cn } from '@/lib/utils';
 
-const colorClasses: { [key: string]: string } = {
-  primary: 'bg-primary',
-  accent: 'bg-accent',
-  secondary: 'bg-secondary',
-};
-
 const ServicesCarousel = () => {
+  const [isMobile, setIsMobile] = useState(false);
+
   useEffect(() => {
-    function classToggle() {
-      const el = document.querySelector('.icon-cards__content');
-      if (el) {
-        el.classList.toggle('step-animation');
+    const checkMobile = () => {
+      setIsMobile(window.innerWidth < 768);
+    };
+
+    checkMobile();
+    window.addEventListener('resize', checkMobile);
+
+    const classToggle = () => {
+      if (window.innerWidth >= 768) {
+        const el = document.querySelector('.icon-cards__content');
+        if (el) {
+          el.classList.toggle('step-animation');
+        }
       }
-    }
+    };
 
     const toggle = document.querySelector('#toggle-animation');
     if (toggle) {
       toggle.addEventListener('click', classToggle);
     }
-
-    // Ensure animation is on by default
-    const contentEl = document.querySelector('.icon-cards__content');
-    if (contentEl) {
-        contentEl.classList.add('step-animation');
+    
+    // Auto-start animation on desktop
+    if (window.innerWidth >= 768) {
+        const contentEl = document.querySelector('.icon-cards__content');
+        if (contentEl) {
+            contentEl.classList.add('step-animation');
+        }
     }
 
+
     return () => {
+      window.removeEventListener('resize', checkMobile);
       if (toggle) {
         toggle.removeEventListener('click', classToggle);
       }
     };
   }, []);
 
-  // We need to duplicate services to have enough cards for a smooth looping animation
+  // We need to duplicate services to have enough cards for a smooth looping animation on desktop
   const duplicatedServices = [...services, ...services, ...services];
   
   // Define the number of cards to show in the carousel
@@ -61,13 +70,13 @@ const ServicesCarousel = () => {
         <div className="flex items-center justify-center">
             <figure className="icon-cards">
             <div className="icon-cards__content">
-                {duplicatedServices.slice(0, cardsToShow).map((service, index) => (
+                {(isMobile ? services : duplicatedServices.slice(0, cardsToShow)).map((service, index) => (
                 <div 
                     key={index} 
                     className="icon-cards__item"
-                    style={{ 
+                    style={!isMobile ? { 
                         transform: `rotateY(${index * angle}deg) translateZ(35vw)`
-                    }}
+                    } : {}}
                 >
                     <div className="service-card-inner">
                         <div className={cn("service-icon", `service-icon--${service.color}`)}>
