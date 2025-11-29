@@ -1,3 +1,88 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "Abstract 3D shapes floating",
+      "imageUrl": "https://images.unsplash.com/photo-1622737133809-d95047b9e673?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMDNkfGVufDB8fHx8MTc2NDQxMjIyN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract 3d"
+    },
+    {
+      "id": "portfolio1",
+      "description": "E-commerce platform interface",
+      "imageUrl": "https://images.unsplash.com/photo-1694878982063-9c41c1d94f4c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3ZWJzaXRlJTIwaW50ZXJmYWNlfGVufDB8fHx8MTc2NDQxMjIyN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "website interface"
+    },
+    {
+      "id": "portfolio2",
+      "description": "Social media campaign graphic",
+      "imageUrl": "https://images.unsplash.com/photo-1724862936518-ae7fcfc052c1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzb2NpYWwlMjBtZWRpYXxlbnwwfHx8fDE3NjQzMTc1MjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "social media"
+    },
+    {
+      "id": "portfolio3",
+      "description": "CV builder interface",
+      "imageUrl": "https://images.unsplash.com/photo-1762330472769-cb8e6c8324d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxyZWNydWl0bWVudCUyMHNvZnR3YXJlfGVufDB8fHx8MTc2NDQxMjIyN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "recruitment software"
+    },
+    {
+      "id": "portfolio4",
+      "description": "Data automation dashboard",
+      "imageUrl": "https://images.unsplash.com/photo-1653933686802-86d21b59b03b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkYXNoYm9hcmQlMjBhdXRvbWF0aW9ufGVufDB8fHx8MTc2NDM1NjM3OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dashboard automation"
+    },
+    {
+      "id": "portfolio5",
+      "description": "Modern corporate website design",
+      "imageUrl": "https://images.unsplash.com/photo-1723002312141-027f132f62de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb3Jwb3JhdGUlMjB3ZWJzaXRlfGVufDB8fHx8MTc2NDM1ODk1NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "corporate website"
+    },
+    {
+      "id": "portfolio6",
+      "description": "Marketing brand strategy board",
+      "imageUrl": "https://images.unsplash.com/photo-1660220939045-55d36e8800de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzdHJhdGVneSUyMGJvYXJkfGVufDB8fHx8MTc2NDMzNjEyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "strategy board"
+    },
+    {
+      "id": "studio-project1",
+      "description": "Complex web application dashboard",
+      "imageUrl": "https://images.unsplash.com/photo-1559028006-448665bd7c7f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3ZWIlMjBhcHBsaWNhdGlvbnxlbnwwfHx8fDE3NjQzOTIxMzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "web application"
+    },
+    {
+      "id": "studio-project2",
+      "description": "Sleek e-commerce storefront",
+      "imageUrl": "https://images.unsplash.com/photo-1688561807403-ba262590f86f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxlY29tbWVyY2UlMjBzdG9yZXxlbnwwfHx8fDE3NjQzNzU5MzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ecommerce store"
+    },
+    {
+      "id": "team1",
+      "description": "Professional headshot of Jane Doe",
+      "imageUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwcm9mZXNzaW9uYWwlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjQzMzE4MTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "team2",
+      "description": "Professional headshot of John Smith",
+      "imageUrl": "https://images.unsplash.com/photo-1607990283143-e81e7a2c9349?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwcm9mZXNzaW9uYWwlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjQzMzE4MTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "team3",
+      "description": "Professional headshot of Emily White",
+      "imageUrl": "https://images.unsplash.com/photo-1655249493799-9cee4fe983bb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwcm9mZXNzaW9uYWwlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjQzMzE4MTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "cveeez-ss1",
+      "description": "Screenshot of AI CV Builder",
+      "imageUrl": "https://images.unsplash.com/photo-1690553562495-b08140ae4d4d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx1aSUyMHNjcmVlbnNob3R8ZW58MHx8fHwxNzY0NDEyMjI3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ui screenshot"
+    },
+    {
+      "id": "cveeez-ss2",
+      "description": "Screenshot of Job Portal",
+      "imageUrl": "https://images.unsplash.com/photo-1690553562495-b08140ae4d4d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx1aSUyMHNjcmVlbnNob3R8ZW58MHx8fHwxNzY0NDEyMjI3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ui screenshot"
+    }
+  ]
 }
