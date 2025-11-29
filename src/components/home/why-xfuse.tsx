@@ -11,42 +11,36 @@ const features = [
     titleKey: "feature1.title",
     descriptionKey: "feature1.description",
     color: "hsl(var(--primary-hsl))",
-    shadow: "shadow-[0_0_30px_rgba(45,127,227,0.5)]"
   },
   {
     icon: Palette,
     titleKey: "feature2.title",
     descriptionKey: "feature2.description",
     color: "hsl(var(--accent-hsl))",
-    shadow: "shadow-[0_0_30px_rgba(255,107,107,0.5)]"
   },
   {
     icon: Server,
     titleKey: "feature3.title",
     descriptionKey: "feature3.description",
     color: "hsl(var(--chart-3-hsl))",
-    shadow: "shadow-[0_0_30px_rgba(0,184,148,0.5)]"
   },
   {
     icon: BarChart,
     titleKey: "feature4.title",
     descriptionKey: "feature4.description",
     color: "hsl(var(--primary-hsl))",
-    shadow: "shadow-[0_0_30px_rgba(45,127,227,0.5)]"
   },
   {
     icon: Zap,
     titleKey: "feature5.title",
     descriptionKey: "feature5.description",
     color: "hsl(var(--accent-hsl))",
-    shadow: "shadow-[0_0_30px_rgba(255,107,107,0.5)]"
   },
   {
     icon: Handshake,
     titleKey: "feature6.title",
     descriptionKey: "feature6.description",
     color: "hsl(var(--chart-3-hsl))",
-    shadow: "shadow-[0_0_30px_rgba(0,184,148,0.5)]"
   },
 ];
 
