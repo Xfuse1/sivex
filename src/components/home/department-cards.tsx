@@ -6,7 +6,6 @@ import { ArrowRight } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
-import { departments } from '@/lib/data';
 import { AnimatedSection } from '@/components/shared/animated-section';
 import { Button } from '@/components/ui/button';
 import ElectricBorder from '../shared/ElectricBorder';
@@ -20,9 +19,9 @@ const borderColors = [
 export default function DepartmentCards() {
   const t = useTranslations('departments');
   const depts = [
-    { name: t('studioTitle'), description: t('studioDescription'), link: '/studio' },
-    { name: t('marketingTitle'), description: t('marketingDescription'), link: '/marketing' },
-    { name: t('cveeezTitle'), description: t('cveeezDescription'), link: '/cveeez' },
+    { name: t('studioTitle'), description: t('studioDescription'), link: '/studio', external: false },
+    { name: t('marketingTitle'), description: t('marketingDescription'), link: '/marketing', external: false },
+    { name: t('cveeezTitle'), description: t('cveeezDescription'), link: 'https://cveeez.com', external: true },
   ];
 
   return (
@@ -66,7 +65,7 @@ export default function DepartmentCards() {
                       }}
                       className="hover:opacity-80 border"
                       >
-                        <Link href={dept.link}>
+                        <Link href={dept.link} target={dept.external ? '_blank' : '_self'} rel={dept.external ? 'noopener noreferrer' : ''}>
                           {t('learnMore')} <ArrowRight className="ms-2 h-4 w-4 icon-animate" />
                         </Link>
                       </Button>

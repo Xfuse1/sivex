@@ -124,10 +124,3 @@ export const testimonials = [
     { quote: "XFUSE Marketing transformed our online presence. Their strategic approach to content is second to none.", author: "CEO of Innovate Inc." },
     { quote: "The customer journey map they developed gave us incredible insights. Highly recommended.", author: "Marketing Director at TechCorp" },
 ];
-
-export const cveeezFeatures = [
-    { title: "AI CV Builder", description: "Generate a professional CV in minutes with our AI-powered tool." },
-    { title: "Job Portal", description: "Browse thousands of job listings from top companies." },
-    { title: "Recruitment Services", description: "End-to-end recruitment solutions for businesses of all sizes." },
-    { title: "HR Tools", description: "A suite of tools to streamline your hiring and HR processes." },
-];
