@@ -1,48 +1,42 @@
 import { AnimatedSection } from '@/components/shared/animated-section';
+import SpotlightCard from '../shared/SpotlightCard';
 
 export default function About() {
   return (
     <AnimatedSection>
-      <div className="container max-w-4xl text-left">
+      <div className="container max-w-5xl text-left">
         <h2 className="mb-8 text-center font-headline text-3xl font-bold md:text-4xl">
           About XFuse Group
         </h2>
 
-        <p className="mb-6 text-lg text-muted-foreground">
+        <p className="mb-6 text-center text-lg text-muted-foreground md:text-xl">
           At XFuse Group, we transform ideas into a fully integrated digital
-          reality. We are a specialized group made up of three core divisions that
-          work seamlessly together to deliver complete digital solutions: Web
-          Development, Digital Marketing, and HR Tech &amp; Recruitment Services.
+          reality.
         </p>
-        <p className="mb-12 text-lg text-muted-foreground">
-          We believe that real success starts with a deep understanding of the
-          client’s needs. By combining creativity with high-quality engineering,
-          we build digital experiences that give your brand the strength it truly
-          deserves.
+        <p className="mb-12 text-center text-lg text-muted-foreground">
+          We are a specialized group made up of three core divisions that work
+          seamlessly together to deliver complete digital solutions: Web
+          Development, Digital Marketing, and HR Tech &amp; Recruitment
+          Services.
         </p>
 
-        <div className="grid grid-cols-1 gap-12 md:grid-cols-2">
-          <div>
+        <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
+          <SpotlightCard spotlightColor="hsla(var(--primary) / 0.15)">
             <h3 className="mb-4 font-headline text-2xl font-bold">
               ⭐ Our Mission
             </h3>
             <p className="mb-4 text-muted-foreground">
-              To create digital solutions that bring together:
+              To create digital solutions that bring together: Quality, Speed,
+              Scalability, and Real Results.
             </p>
-            <ul className="list-inside list-disc space-y-2 text-muted-foreground">
-              <li>Quality</li>
-              <li>Speed</li>
-              <li>Scalability</li>
-              <li>Real Results</li>
-            </ul>
             <p className="mt-4 text-muted-foreground">
               We don’t work as a service provider —{' '}
               <strong className="text-foreground">we work as your Success Partner.</strong> We
-              listen… analyze… innovate… then build a product designed to stand
-              the test of time.
+              listen… analyze… innovate… then build a product designed to
+              stand the test of time.
             </p>
-          </div>
-          <div>
+          </SpotlightCard>
+          <SpotlightCard spotlightColor="hsla(var(--accent) / 0.1)">
             <h3 className="mb-4 font-headline text-2xl font-bold">
               ⭐ Our Vision
             </h3>
@@ -54,28 +48,30 @@ export default function About() {
               <li>Advanced technology</li>
               <li>Modern marketing strategies</li>
               <li>Intelligent recruitment solutions</li>
-              <li>
-                A specialized team that works as a partner, not just an executor
-              </li>
+              <li>A specialized team that works as a partner</li>
             </ul>
-          </div>
+          </SpotlightCard>
         </div>
 
-        <div className="mt-12 rounded-lg bg-secondary/30 p-8 text-center">
-          <h3 className="mb-4 font-headline text-2xl font-bold">
-            ⭐ Our Team
-          </h3>
-          <p className="mb-6 text-muted-foreground">
-            The XFuse team is composed of: Developers, Marketers, Content
-            writers, Designers, Researchers, and HR specialists.
-          </p>
-          <p className="text-lg text-foreground">
-            We are united by one passion:{' '}
-            <strong className="font-semibold">
-              Building meaningful work that delivers real results and lasting
-              impact.
-            </strong>
-          </p>
+        <div className="mt-8">
+            <SpotlightCard>
+                <div className="text-center">
+                    <h3 className="mb-4 font-headline text-2xl font-bold">
+                    ⭐ Our Team
+                    </h3>
+                    <p className="mb-6 text-muted-foreground">
+                        The XFuse team is composed of: Developers, Marketers, Content
+                        writers, Designers, Researchers, and HR specialists.
+                    </p>
+                    <p className="text-lg text-foreground">
+                        We are united by one passion:{' '}
+                        <strong className="font-semibold">
+                        Building meaningful work that delivers real results and lasting
+                        impact.
+                        </strong>
+                    </p>
+                </div>
+            </SpotlightCard>
         </div>
       </div>
     </AnimatedSection>
