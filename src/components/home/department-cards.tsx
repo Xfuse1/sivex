@@ -10,6 +10,12 @@ import { AnimatedSection } from '@/components/shared/animated-section';
 import { Button } from '@/components/ui/button';
 import ElectricBorder from '../shared/ElectricBorder';
 
+const borderColors = [
+  'hsl(var(--primary))',
+  'hsl(var(--accent))',
+  'hsl(var(--chart-3))',
+];
+
 export default function DepartmentCards() {
   return (
     <AnimatedSection className="bg-secondary/20">
@@ -26,7 +32,7 @@ export default function DepartmentCards() {
             >
               <ElectricBorder
                 className="h-full"
-                color="hsl(var(--primary))"
+                color={borderColors[index % borderColors.length]}
                 speed={0.5}
                 chaos={0.3}
                 thickness={1}
