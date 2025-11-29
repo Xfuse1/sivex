@@ -2,6 +2,9 @@
 
 import * as React from "react"
 import { Languages } from "lucide-react"
+import { useLocale } from "next-intl";
+import { useRouter, usePathname } from "@/navigation";
+
 
 import { Button } from "@/components/ui/button"
 import {
@@ -11,14 +14,13 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu"
 
-// This is a placeholder for a real i18n implementation.
-// In a real app, you would use a library like 'next-intl' or 'react-i18next'
-// and the onClick handlers would change the application's locale.
 export function LanguageToggle() {
+  const router = useRouter();
+  const pathname = usePathname();
+  const locale = useLocale();
+
   const handleLanguageChange = (lang: 'en' | 'ar') => {
-    alert(`Language switched to ${lang}. \nNOTE: This is a UI demonstration. Full i18n implementation required.`);
-    // In a real implementation, you would likely do:
-    // router.push(pathname, { locale: lang });
+    router.replace(pathname, { locale: lang });
   }
 
   return (
@@ -30,10 +32,10 @@ export function LanguageToggle() {
         </Button>
       </DropdownMenuTrigger>
       <DropdownMenuContent align="end">
-        <DropdownMenuItem onClick={() => handleLanguageChange("en")}>
+        <DropdownMenuItem disabled={locale === 'en'} onClick={() => handleLanguageChange("en")}>
           English
         </DropdownMenuItem>
-        <DropdownMenuItem onClick={() => handleLanguageChange("ar")}>
+        <DropdownMenuItem disabled={locale === 'ar'} onClick={() => handleLanguageChange("ar")}>
           العربية
         </DropdownMenuItem>
       </DropdownMenuContent>
