@@ -8,8 +8,8 @@ export default function ContactPage() {
   const whatsappUrl = "https://wa.me/201508557715?text=Hello%2C%20I'd%20like%20to%20chat%20about%20your%20services.";
   return (
     <AnimatedSection className="pt-24 md:pt-32">
-      <div className="container">
-        <div className="mx-auto max-w-4xl text-center">
+      <div className="container mx-auto max-w-4xl">
+        <div className="text-center">
           <h1 className="font-headline text-4xl font-bold md:text-6xl">Let's Build Together</h1>
           <p className="mt-6 text-lg text-muted-foreground">
             Have a project in mind or just want to say hello? We'd love to hear from you. Fill out the form below or reach out to us directly.
@@ -18,7 +18,7 @@ export default function ContactPage() {
 
         <div className="mx-auto mt-16 grid max-w-4xl grid-cols-1 gap-12 md:grid-cols-2">
           <Card>
-            <CardHeader>
+            <CardHeader className='text-left'>
               <CardTitle>Send us a Message</CardTitle>
               <CardDescription>We'll get back to you as soon as possible.</CardDescription>
             </CardHeader>
@@ -29,7 +29,7 @@ export default function ContactPage() {
 
           <div className="flex flex-col gap-8">
             <Card>
-              <CardHeader>
+              <CardHeader className='text-left'>
                 <CardTitle>Direct Contact</CardTitle>
                 <CardDescription>For immediate inquiries.</CardDescription>
               </CardHeader>

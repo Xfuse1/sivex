@@ -14,7 +14,7 @@ export default function MarketingPage() {
   return (
     <div>
       <AnimatedSection className="pt-24 md:pt-32">
-        <div className="container text-center">
+        <div className="container mx-auto max-w-6xl text-center">
           <Badge variant="outline" className="mb-4">XFUSE Marketing</Badge>
           <h1 className="font-headline text-4xl font-bold md:text-6xl">Creative Strategies, Measurable Growth</h1>
           <p className="mx-auto mt-6 max-w-3xl text-lg text-muted-foreground">
@@ -24,11 +24,11 @@ export default function MarketingPage() {
       </AnimatedSection>
 
       <AnimatedSection>
-        <div className="container">
+        <div className="container mx-auto max-w-6xl">
           <h2 className="mb-12 text-center font-headline text-3xl font-bold">Our Services</h2>
-          <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mx-auto grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3 place-items-center">
             {xfuseMarketingServices.map(service => (
-              <Card key={service}>
+              <Card key={service} className='w-full text-left'>
                 <CardHeader>
                   <CardTitle>{service}</CardTitle>
                 </CardHeader>
@@ -39,9 +39,9 @@ export default function MarketingPage() {
       </AnimatedSection>
 
       <AnimatedSection className="bg-secondary/20">
-        <div className="container">
+        <div className="container mx-auto max-w-6xl">
           <h2 className="mb-12 text-center font-headline text-3xl font-bold">The Customer Journey</h2>
-          <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
+          <div className="mx-auto grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4 place-items-center">
             <div className="text-center">
               <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary"><Target /></div>
               <h3 className="text-xl font-bold">Awareness</h3>
@@ -67,13 +67,13 @@ export default function MarketingPage() {
       </AnimatedSection>
       
       <AnimatedSection>
-        <div className="container">
+        <div className="container mx-auto max-w-6xl">
           <h2 className="mb-12 text-center font-headline text-3xl font-bold">Meet the Team</h2>
-          <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 md:grid-cols-3">
+          <div className="mx-auto grid grid-cols-1 gap-8 sm:grid-cols-2 md:grid-cols-3 place-items-center">
             {marketingTeam.map(member => {
               const image = PlaceHolderImages.find(p => p.id === member.imageId);
               return (
-              <Card key={member.name} className="text-center">
+              <Card key={member.name} className="text-center w-full">
                 <CardContent className="pt-6">
                   <Avatar className="mx-auto h-24 w-24">
                     {image && <AvatarImage src={image.imageUrl} alt={member.name} data-ai-hint={image.imageHint}/>}
@@ -89,11 +89,11 @@ export default function MarketingPage() {
       </AnimatedSection>
 
       <AnimatedSection className="bg-secondary/20">
-        <div className="container">
+        <div className="container mx-auto max-w-6xl">
           <h2 className="mb-12 text-center font-headline text-3xl font-bold">What Our Clients Say</h2>
-          <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
+          <div className="mx-auto grid grid-cols-1 gap-8 md:grid-cols-2 place-items-center">
             {testimonials.map((testimonial, index) => (
-              <Card key={index}>
+              <Card key={index} className='w-full text-left'>
                 <CardHeader>
                   <CardDescription>"{testimonial.quote}"</CardDescription>
                 </CardHeader>
@@ -107,7 +107,7 @@ export default function MarketingPage() {
       </AnimatedSection>
 
       <AnimatedSection>
-        <div className="container text-center">
+        <div className="container mx-auto max-w-6xl text-center">
           <h2 className="font-headline text-3xl font-bold">Ready to amplify your brand?</h2>
           <p className="mx-auto mt-4 max-w-xl text-lg text-muted-foreground">
             Let's create a marketing strategy that delivers real results.

@@ -27,8 +27,8 @@ export default function DepartmentCards() {
 
   return (
     <AnimatedSection className="bg-secondary/20">
-      <div className="container">
-        <div className="grid grid-cols-1 gap-8 md:grid-cols-3 md:justify-items-center">
+      <div className="container mx-auto max-w-6xl">
+        <div className="mx-auto grid grid-cols-1 gap-8 md:grid-cols-3 place-items-center">
           {depts.map((dept, index) => {
             const color = borderColors[index % borderColors.length];
             const isAccent = color.includes('accent');
@@ -50,7 +50,7 @@ export default function DepartmentCards() {
                   thickness={1.5}
                   style={{ borderRadius: 'var(--radius)' }}
                 >
-                  <Card className="flex h-full transform-gpu flex-col transition-all duration-300">
+                  <Card className="flex h-full transform-gpu flex-col transition-all duration-300 text-left">
                     <CardHeader>
                       <CardTitle className="font-headline text-2xl">{dept.name}</CardTitle>
                       <CardDescription>{dept.description}</CardDescription>

@@ -16,7 +16,7 @@ export default function CveeezPage() {
   return (
     <div>
       <AnimatedSection className="pt-24 md:pt-32">
-        <div className="container text-center">
+        <div className="container mx-auto max-w-6xl text-center">
           <Badge variant="outline" className="mb-4">CVEEEZ</Badge>
           <h1 className="font-headline text-4xl font-bold md:text-6xl">The Future of Recruitment is Here</h1>
           <p className="mx-auto mt-6 max-w-3xl text-lg text-muted-foreground">
@@ -26,9 +26,9 @@ export default function CveeezPage() {
       </AnimatedSection>
 
       <AnimatedSection>
-        <div className="container">
+        <div className="container mx-auto max-w-6xl">
           <div className="grid grid-cols-1 items-center gap-12 md:grid-cols-2">
-            <div>
+            <div className='text-left'>
               <h2 className="font-headline text-3xl font-bold">Recruitment, Reimagined</h2>
               <p className="mt-4 text-muted-foreground">
                 We're revolutionizing the hiring process for both candidates and employers. Our intelligent platform streamlines everything from CV creation to job application and candidate management, making recruitment faster, smarter, and more effective.
@@ -52,11 +52,11 @@ export default function CveeezPage() {
       </AnimatedSection>
       
       <AnimatedSection className="bg-secondary/20">
-        <div className="container">
+        <div className="container mx-auto max-w-6xl">
           <h2 className="mb-12 text-center font-headline text-3xl font-bold">Platform Features</h2>
-          <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mx-auto grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4 place-items-center">
             {cveeezFeatures.map(feature => (
-              <Card key={feature.title}>
+              <Card key={feature.title} className="text-left w-full">
                 <CardHeader>
                   <CardTitle>{feature.title}</CardTitle>
                 </CardHeader>
@@ -74,13 +74,13 @@ export default function CveeezPage() {
       </AnimatedSection>
       
       <AnimatedSection className="bg-secondary/20">
-        <div className="container">
+        <div className="container mx-auto max-w-6xl">
           <div className="grid items-center gap-12 md:grid-cols-2">
             <div className="relative h-80">
                 {ss2 && <Image src={ss2.imageUrl} alt="Marketplace Screenshot" fill className="rounded-lg object-cover" data-ai-hint={ss2.imageHint}/>}
             </div>
-            <div className="md:order-first">
-              <h2 className="font-headline text-3xl font-bold">Marketplace & E-commerce</h2>
+            <div className="md:order-first text-left">
+              <h2 className="font-headline text-3xl font-bold">Marketplace &amp; E-commerce</h2>
               <p className="mt-4 text-muted-foreground">
                 Beyond recruitment, CVEEEZ offers a marketplace for professional services and digital products, creating a vibrant ecosystem for career growth and business development.
               </p>
@@ -95,7 +95,7 @@ export default function CveeezPage() {
       </AnimatedSection>
 
       <AnimatedSection>
-        <div className="container text-center">
+        <div className="container mx-auto max-w-6xl text-center">
           <h2 className="font-headline text-3xl font-bold">Ready to find your next opportunity?</h2>
           <p className="mx-auto mt-4 max-w-xl text-lg text-muted-foreground">
             Join CVEEEZ today and take the next step in your career or find the perfect talent for your team.

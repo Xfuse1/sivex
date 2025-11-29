@@ -67,7 +67,7 @@ export default function About() {
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2">
           {/* Left Column - Image */}
           <motion.div 
-            className="relative"
+            className="relative mx-auto max-w-md"
             initial={{ opacity: 0, x: -50 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, amount: 0.3 }}
@@ -121,7 +121,7 @@ export default function About() {
                     boxShadow: `0 10px 20px -5px ${card.color.replace('hsl','hsla').replace(')',' / 0.2)')}`
                   }}
                 >
-                  <div className="flex items-start gap-4">
+                  <div className="flex items-start gap-4 text-left">
                     <div 
                       className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-lg"
                       style={{ backgroundColor: card.color.replace('hsl','hsla').replace(')',' / 0.1)') }}
