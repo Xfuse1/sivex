@@ -49,14 +49,14 @@ export default function DepartmentCards() {
                     </CardHeader>
                     <CardContent className="flex-grow" />
                     <div className="p-6 pt-0">
-                      <Button asChild variant={isAccent ? "default" : "outline"} style={{
+                      <Button asChild style={{
                         // @ts-ignore
                         '--custom-color': color,
-                        backgroundColor: isAccent ? color : 'transparent',
+                        backgroundColor: color,
                         borderColor: color,
-                        color: isAccent ? 'hsl(var(--accent-foreground))' : color
+                        color: isAccent ? 'hsl(var(--accent-foreground))' : 'hsl(var(--primary-foreground))'
                       }}
-                      className="hover:opacity-80"
+                      className="hover:opacity-80 border"
                       >
                         <Link href={dept.link}>
                           Learn More <ArrowRight className="ml-2 h-4 w-4" />
