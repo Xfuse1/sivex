@@ -3,7 +3,6 @@ import DepartmentCards from '@/components/home/department-cards';
 import ClientHero from '@/components/home/client-hero';
 import ServicesCarousel from '@/components/home/services-carousel';
 import About from '@/components/home/about';
-import WhyXfuse from '@/components/home/why-xfuse';
 
 export default function Home() {
   return (
@@ -11,7 +10,6 @@ export default function Home() {
       <ClientHero />
       <DepartmentCards />
       <About />
-      <WhyXfuse />
       <ServicesCarousel />
       <ContactCta />
     </>
