@@ -2,29 +2,19 @@
 
 import { motion } from 'framer-motion';
 import { ChevronDown } from 'lucide-react';
-import LiquidEther from '@/components/LiquidEther';
 import FloatingShape from '@/components/shared/floating-shape';
+import Ballpit from '../Ballpit';
 
 export default function Hero() {
   return (
     <section className="relative h-screen w-full overflow-hidden">
       <div className="absolute inset-0 z-0">
-        <LiquidEther
-          colors={['#0B1E3B', '#2D7FE3', '#FF6B6B']}
-          mouseForce={20}
-          cursorSize={100}
-          isViscous={false}
-          viscous={30}
-          iterationsViscous={32}
-          iterationsPoisson={32}
-          resolution={0.5}
-          isBounce={false}
-          autoDemo={true}
-          autoSpeed={0.5}
-          autoIntensity={2.2}
-          takeoverDuration={0.25}
-          autoResumeDelay={3000}
-          autoRampDuration={0.6}
+        <Ballpit
+          // colors={[ '#0B1E3B', '#2D7FE3', '#FF6B6B' ]}
+          gravity={0.1}
+          friction={0.9}
+          wallBounce={0.9}
+          followCursor={true}
         />
         <div className="absolute inset-0 bg-background/70" />
       </div>
