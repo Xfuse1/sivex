@@ -19,7 +19,7 @@ export default function FloatingShape() {
     >
       <Image 
         src="https://i.postimg.cc/QxL8zd7D/sivix.png" 
-        alt="XFUSE Logo" 
+        alt="Sivex Logo" 
         width={300} 
         height={300}
         className="object-contain"
