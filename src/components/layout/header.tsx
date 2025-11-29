@@ -40,7 +40,6 @@ export default function Header() {
 
         <div className="hidden items-center gap-2 md:flex">
           <LanguageToggle />
-          <ThemeToggle />
           <Button asChild>
             <Link href="/contact">Start a Project</Link>
           </Button>
@@ -72,7 +71,6 @@ export default function Header() {
           </nav>
           <div className="flex items-center gap-4">
             <LanguageToggle />
-            <ThemeToggle />
           </div>
           <Button asChild>
             <Link href="/contact" onClick={() => setIsOpen(false)}>Start a Project</Link>
