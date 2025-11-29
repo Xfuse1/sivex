@@ -10,7 +10,7 @@ export default function Hero() {
   const t = useTranslations('hero');
   return (
     <section className="relative h-screen w-full overflow-hidden">
-      <div className="container relative z-10 mx-auto flex h-full max-w-5xl flex-col items-center justify-center px-4 text-center">
+      <div className="container relative z-10 mx-auto flex h-full max-w-6xl flex-col items-center justify-center px-4 text-center">
         <motion.div
           initial={{ opacity: 0, y: 50 }}
           animate={{ opacity: 1, y: 0 }}
@@ -48,7 +48,7 @@ export default function Hero() {
         transition={{ duration: 1, delay: 1 }}
         className="absolute bottom-10 left-1/2 -translate-x-1/2"
       >
-        <ChevronDown className="h-8 w-8 animate-bounce text-muted-foreground" />
+        <ChevronDown className="h-8 w-8 animate-bounce text-muted-foreground icon-animate" />
       </motion.div>
     </section>
   );

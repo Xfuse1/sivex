@@ -67,7 +67,7 @@ export default function DepartmentCards() {
                       className="hover:opacity-80 border"
                       >
                         <Link href={dept.link}>
-                          {t('learnMore')} <ArrowRight className="ms-2 h-4 w-4" />
+                          {t('learnMore')} <ArrowRight className="ms-2 h-4 w-4 icon-animate" />
                         </Link>
                       </Button>
                     </div>

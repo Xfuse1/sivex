@@ -74,7 +74,7 @@ export default function WhyXfuse() {
           {t('subtitle')}
         </p>
 
-        <div className="mx-auto grid grid-cols-1 justify-items-center gap-8 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mx-auto grid grid-cols-1 justify-items-center gap-8 md:grid-cols-2 lg:grid-cols-3 place-items-center">
           {features.map((feature, i) => (
             <motion.div
               key={feature.titleKey}
@@ -98,7 +98,7 @@ export default function WhyXfuse() {
                   className="mb-5 flex h-16 w-16 items-center justify-center rounded-full bg-opacity-10"
                   style={{ backgroundColor: feature.color.replace('hsl','hsla').replace(')',' / 0.1)') }}
                 >
-                  <feature.icon className="h-8 w-8" style={{ color: feature.color }}/>
+                  <feature.icon className="h-8 w-8 icon-animate" style={{ color: feature.color }}/>
                 </div>
                 <h3 className="mb-3 font-headline text-xl font-bold text-foreground">
                   {t(feature.titleKey)}

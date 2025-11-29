@@ -97,7 +97,7 @@ export default function About() {
                   boxShadow: '0 0 20px hsla(var(--primary-hsl), 0.3)',
                 }}
               >
-                <Award className="h-5 w-5 text-primary" />
+                <Award className="h-5 w-5 text-primary icon-animate" />
                 <span>+5 Years Experience</span>
               </div>
             </motion.div>
@@ -126,7 +126,7 @@ export default function About() {
                       className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-lg"
                       style={{ backgroundColor: card.color.replace('hsl','hsla').replace(')',' / 0.1)') }}
                     >
-                      <card.icon className="h-6 w-6" style={{ color: card.color }} />
+                      <card.icon className="h-6 w-6 icon-animate" style={{ color: card.color }} />
                     </div>
                     <div>
                       <h3 className="mb-2 font-headline text-xl font-bold">{card.title}</h3>

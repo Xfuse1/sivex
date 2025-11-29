@@ -81,7 +81,7 @@ export function ContactForm() {
           )}
         />
         <Button type="submit" className="w-full">
-          <MessageSquare className="mr-2 h-4 w-4" />
+          <MessageSquare className="mr-2 h-4 w-4 icon-animate" />
           {t('sendButton')}
         </Button>
       </form>

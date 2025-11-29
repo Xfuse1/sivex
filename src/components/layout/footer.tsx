@@ -6,11 +6,11 @@ export default function Footer() {
   const whatsappUrl = "https://wa.me/201508557715?text=Hello%2C%20I'd%20like%20to%20chat%20about%20your%20services.";
   return (
     <footer className="border-t border-border/40 bg-background/95">
-      <div className="container py-12">
-        <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
-          <div className="flex flex-col gap-4">
+      <div className="container mx-auto max-w-6xl py-12 text-center">
+        <div className="grid grid-cols-1 gap-8 text-center md:grid-cols-3">
+          <div className="flex flex-col items-center gap-4 md:items-start">
             <Link href="/" className="flex items-center gap-2 font-headline text-lg font-bold">
-              <Code className="h-6 w-6 text-primary" />
+              <Code className="h-6 w-6 text-primary icon-animate" />
               <span>XFUSE</span>
             </Link>
             <p className="max-w-xs text-sm text-muted-foreground">
@@ -19,7 +19,7 @@ export default function Footer() {
           </div>
 
           <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 md:col-span-2">
-            <div className="flex flex-col gap-3">
+            <div className="flex flex-col items-center gap-3 md:items-start">
               <h4 className="font-semibold">Navigate</h4>
               {navLinks.map((link) => (
                 <Link
@@ -31,18 +31,18 @@ export default function Footer() {
                 </Link>
               ))}
             </div>
-             <div className="flex flex-col gap-3">
+             <div className="flex flex-col items-center gap-3 md:items-start">
               <h4 className="font-semibold">Contact</h4>
               <a href="mailto:hello@xfuse.com" className="flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-primary">
-                <Mail className="h-4 w-4" />
+                <Mail className="h-4 w-4 icon-animate" />
                 <span>Email</span>
               </a>
               <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-primary">
-                 <MessageSquare className="h-4 w-4" />
+                 <MessageSquare className="h-4 w-4 icon-animate" />
                  <span>WhatsApp</span>
               </a>
                <a href="#" className="flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-primary">
-                 <Bot className="h-4 w-4" />
+                 <Bot className="h-4 w-4 icon-animate" />
                  <span>Social</span>
               </a>
             </div>

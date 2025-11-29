@@ -76,7 +76,7 @@ const ServiceCarousel = ({ services, color, id }: { services: any[], color: stri
                   className="mb-6 flex h-14 w-14 items-center justify-center rounded-lg"
                   style={{ backgroundColor: color.replace('hsl(','hsla(').replace(')',' / 0.1)') }}
                 >
-                  <service.icon className="h-8 w-8" style={{ color }}/>
+                  <service.icon className="h-8 w-8 icon-animate" style={{ color }}/>
                 </div>
                 <h3 className="mb-3 font-headline text-xl font-bold text-foreground">
                   {t(service.titleKey)}

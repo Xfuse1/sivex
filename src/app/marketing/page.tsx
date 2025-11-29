@@ -12,7 +12,7 @@ import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 
 export default function MarketingPage() {
   return (
-    <div>
+    <div className="flex flex-col items-center justify-center text-center">
       <AnimatedSection className="pt-24 md:pt-32">
         <div className="container mx-auto max-w-6xl text-center">
           <Badge variant="outline" className="mb-4">XFUSE Marketing</Badge>
@@ -39,26 +39,26 @@ export default function MarketingPage() {
       </AnimatedSection>
 
       <AnimatedSection className="bg-secondary/20">
-        <div className="container mx-auto max-w-6xl">
+        <div className="container mx-auto max-w-6xl text-center">
           <h2 className="mb-12 text-center font-headline text-3xl font-bold">The Customer Journey</h2>
           <div className="mx-auto grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4 place-items-center">
             <div className="text-center">
-              <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary"><Target /></div>
+              <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary"><Target className="icon-animate" /></div>
               <h3 className="text-xl font-bold">Awareness</h3>
               <p className="mt-2 text-muted-foreground">Capturing attention with compelling content and targeted ads.</p>
             </div>
             <div className="text-center">
-              <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary"><Bot /></div>
+              <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary"><Bot className="icon-animate" /></div>
               <h3 className="text-xl font-bold">Consideration</h3>
               <p className="mt-2 text-muted-foreground">Nurturing leads with valuable information and building trust.</p>
             </div>
             <div className="text-center">
-              <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary"><BarChart /></div>
+              <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary"><BarChart className="icon-animate" /></div>
               <h3 className="text-xl font-bold">Conversion</h3>
               <p className="mt-2 text-muted-foreground">Driving action with optimized funnels and clear calls-to-action.</p>
             </div>
             <div className="text-center">
-              <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary"><Heart /></div>
+              <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary"><Heart className="icon-animate" /></div>
               <h3 className="text-xl font-bold">Loyalty</h3>
               <p className="mt-2 text-muted-foreground">Fostering long-term relationships through engagement and community.</p>
             </div>
@@ -67,7 +67,7 @@ export default function MarketingPage() {
       </AnimatedSection>
       
       <AnimatedSection>
-        <div className="container mx-auto max-w-6xl">
+        <div className="container mx-auto max-w-6xl text-center">
           <h2 className="mb-12 text-center font-headline text-3xl font-bold">Meet the Team</h2>
           <div className="mx-auto grid grid-cols-1 gap-8 sm:grid-cols-2 md:grid-cols-3 place-items-center">
             {marketingTeam.map(member => {
@@ -89,7 +89,7 @@ export default function MarketingPage() {
       </AnimatedSection>
 
       <AnimatedSection className="bg-secondary/20">
-        <div className="container mx-auto max-w-6xl">
+        <div className="container mx-auto max-w-6xl text-center">
           <h2 className="mb-12 text-center font-headline text-3xl font-bold">What Our Clients Say</h2>
           <div className="mx-auto grid grid-cols-1 gap-8 md:grid-cols-2 place-items-center">
             {testimonials.map((testimonial, index) => (

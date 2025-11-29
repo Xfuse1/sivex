@@ -14,7 +14,7 @@ export default function CveeezPage() {
   const ss2 = PlaceHolderImages.find(p => p.id === 'cveeez-ss2');
 
   return (
-    <div>
+    <div className="flex flex-col items-center justify-center text-center">
       <AnimatedSection className="pt-24 md:pt-32">
         <div className="container mx-auto max-w-6xl text-center">
           <Badge variant="outline" className="mb-4">CVEEEZ</Badge>
@@ -35,11 +35,11 @@ export default function CveeezPage() {
               </p>
               <ul className="mt-6 space-y-4">
                 <li className="flex items-start gap-3">
-                  <Cpu className="mt-1 h-5 w-5 flex-shrink-0 text-primary" />
+                  <Cpu className="mt-1 h-5 w-5 flex-shrink-0 text-primary icon-animate" />
                   <span><strong className="text-foreground">For Candidates:</strong> Build a standout CV with our AI assistant and get matched with jobs that fit your profile.</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <Users className="mt-1 h-5 w-5 flex-shrink-0 text-primary" />
+                  <Users className="mt-1 h-5 w-5 flex-shrink-0 text-primary icon-animate" />
                   <span><strong className="text-foreground">For Employers:</strong> Access a pool of qualified candidates and use our HR tools to manage your hiring pipeline efficiently.</span>
                 </li>
               </ul>
@@ -52,7 +52,7 @@ export default function CveeezPage() {
       </AnimatedSection>
       
       <AnimatedSection className="bg-secondary/20">
-        <div className="container mx-auto max-w-6xl">
+        <div className="container mx-auto max-w-6xl text-center">
           <h2 className="mb-12 text-center font-headline text-3xl font-bold">Platform Features</h2>
           <div className="mx-auto grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4 place-items-center">
             {cveeezFeatures.map(feature => (
@@ -86,7 +86,7 @@ export default function CveeezPage() {
               </p>
               <Button asChild variant="link" className="mt-4 p-0">
                 <Link href="#">
-                  Explore the Marketplace <ArrowRight className="ml-2 h-4 w-4" />
+                  Explore the Marketplace <ArrowRight className="ml-2 h-4 w-4 icon-animate" />
                 </Link>
               </Button>
             </div>

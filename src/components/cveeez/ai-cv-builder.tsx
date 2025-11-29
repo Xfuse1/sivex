@@ -116,7 +116,7 @@ export default function AICVBuilder() {
                   {isLoading ? (
                     <Loader2 className="mr-2 h-4 w-4 animate-spin" />
                   ) : (
-                    <Sparkles className="mr-2 h-4 w-4" />
+                    <Sparkles className="mr-2 h-4 w-4 icon-animate" />
                   )}
                   Generate CV
                 </Button>
@@ -136,7 +136,7 @@ export default function AICVBuilder() {
                   {generatedCV && (
                     <>
                     <Button onClick={copyToClipboard} variant="ghost" size="icon" className="absolute top-0 right-0 m-2">
-                        <Clipboard className="h-4 w-4" />
+                        <Clipboard className="h-4 w-4 icon-animate" />
                     </Button>
                     <pre className="whitespace-pre-wrap font-body text-sm">{generatedCV}</pre>
                     </>

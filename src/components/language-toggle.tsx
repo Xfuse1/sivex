@@ -27,7 +27,7 @@ export function LanguageToggle() {
     <DropdownMenu>
       <DropdownMenuTrigger asChild>
         <Button variant="outline" size="icon">
-          <Languages className="h-[1.2rem] w-[1.2rem]" />
+          <Languages className="h-[1.2rem] w-[1.2rem] icon-animate" />
           <span className="sr-only">Toggle language</span>
         </Button>
       </DropdownMenuTrigger>
