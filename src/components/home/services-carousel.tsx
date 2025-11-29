@@ -97,7 +97,7 @@ const ServiceCarousel = ({ services, color, id }: { services: any[], color: stri
        <Button
           variant="outline"
           size="icon"
-          className="absolute -left-2 top-1/2 -translate-y-1/2 h-10 w-10 rounded-full md:-left-4 flex"
+          className="absolute left-2 top-1/2 -translate-y-1/2 h-10 w-10 rounded-full md:left-4 z-10 flex"
           onClick={scrollPrev}
           disabled={!canScrollPrev}
         >
@@ -107,7 +107,7 @@ const ServiceCarousel = ({ services, color, id }: { services: any[], color: stri
         <Button
           variant="outline"
           size="icon"
-          className="absolute -right-2 top-1/2 -translate-y-1/2 h-10 w-10 rounded-full md:-right-4 flex"
+          className="absolute right-2 top-1/2 -translate-y-1/2 h-10 w-10 rounded-full md:right-4 z-10 flex"
           onClick={scrollNext}
           disabled={!canScrollNext}
         >
