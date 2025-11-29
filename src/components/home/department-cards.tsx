@@ -21,7 +21,7 @@ export default function DepartmentCards() {
   const depts = [
     { name: t('studioTitle'), description: t('studioDescription'), link: '/studio', external: false },
     { name: t('marketingTitle'), description: t('marketingDescription'), link: '/marketing', external: false },
-    { name: t('cveeezTitle'), description: t('cveeezDescription'), link: 'https://cveeez.com', external: true },
+    { name: t('cveeezTitle'), description: t('cveeezDescription'), link: 'https://cveeez01.vercel.app/', external: true },
   ];
 
   return (
