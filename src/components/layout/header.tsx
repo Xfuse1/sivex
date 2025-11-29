@@ -8,6 +8,8 @@ import { usePathname } from 'next/navigation';
 import { Button } from '@/components/ui/button';
 import { navLinks } from '@/lib/data';
 import { cn } from '@/lib/utils';
+import { ThemeToggle } from '../theme-toggle';
+import { LanguageToggle } from '../language-toggle';
 
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
@@ -36,7 +38,9 @@ export default function Header() {
           ))}
         </nav>
 
-        <div className="hidden items-center gap-4 md:flex">
+        <div className="hidden items-center gap-2 md:flex">
+          <LanguageToggle />
+          <ThemeToggle />
           <Button asChild>
             <Link href="/contact">Start a Project</Link>
           </Button>
@@ -66,6 +70,10 @@ export default function Header() {
               </Link>
             ))}
           </nav>
+          <div className="flex items-center gap-4">
+            <LanguageToggle />
+            <ThemeToggle />
+          </div>
           <Button asChild>
             <Link href="/contact" onClick={() => setIsOpen(false)}>Start a Project</Link>
           </Button>
