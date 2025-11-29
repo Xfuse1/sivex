@@ -20,7 +20,7 @@ export default function DepartmentCards() {
   return (
     <AnimatedSection className="bg-secondary/20">
       <div className="container">
-        <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
+        <div className="grid grid-cols-1 gap-8 md:grid-cols-3 md:justify-items-center">
           {departments.map((dept, index) => {
             const color = borderColors[index % borderColors.length];
             const isAccent = color.includes('accent');
@@ -32,7 +32,7 @@ export default function DepartmentCards() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.3 }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
-                className="h-full"
+                className="h-full max-w-sm"
               >
                 <ElectricBorder
                   className="h-full"
