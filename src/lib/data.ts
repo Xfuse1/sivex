@@ -1,3 +1,5 @@
+import { Megaphone, Paintbrush, PenTool, BarChart, Bot, Mail, Globe, Server, Settings, FileText, Linkedin, Sparkles, CheckCircle } from 'lucide-react';
+
 export const navLinks = [
   { name: 'Home', href: '/' },
   { name: 'XFUSE Studio', href: '/studio' },
@@ -24,21 +26,90 @@ export const departments = [
   },
 ];
 
-export const featuredWork = [
-  { id: '1', title: 'E-commerce Platform', category: 'Websites', imageId: 'portfolio1' },
-  { id: '2', title: 'Social Media Campaign', category: 'Marketing Work', imageId: 'portfolio2' },
-  { id: '3', title: 'Recruitment Portal Feature', category: 'CVEEEZ Projects', imageId: 'portfolio3' },
-  { id: '4', title: 'Workflow Automation', category: 'Automations', imageId: 'portfolio4' },
-  { id: '5', title: 'Corporate Website', category: 'Websites', imageId: 'portfolio5' },
-  { id: '6', title: 'Brand Strategy', category: 'Marketing Work', imageId: 'portfolio6' },
+export const services = [
+  {
+    icon: Megaphone,
+    title: 'إدارة السوشيال ميديا',
+    description: 'إدارة متكاملة لحساباتك لزيادة التفاعل والوصول.',
+    color: 'primary',
+  },
+  {
+    icon: BarChart,
+    title: 'الإعلانات المدفوعة',
+    description: 'حملات إعلانية مستهدفة لتحقيق أفضل عائد على الاستثمار.',
+    color: 'accent',
+  },
+  {
+    icon: PenTool,
+    title: 'إنشاء وكتابة المحتوى',
+    description: 'محتوى إبداعي وجذاب يعكس هوية علامتك التجارية.',
+    color: 'secondary',
+  },
+  {
+    icon: Globe,
+    title: 'تصميم وتطوير مواقع إلكترونية',
+    description: 'مواقع عصرية وسريعة الاستجابة تعزز وجودك الرقمي.',
+    color: 'primary',
+  },
+  {
+    icon: Server,
+    title: 'تطبيقات الويب واللوحات الإدارية',
+    description: 'حلول مخصصة لإدارة أعمالك بكفاءة وسهولة.',
+    color: 'accent',
+  },
+  {
+    icon: Settings,
+    title: 'الأتمتة التسويقية والتقنية',
+    description: 'أتمتة المهام المتكررة لزيادة الإنتاجية والتركيز على النمو.',
+    color: 'secondary',
+  },
+  {
+    icon: FileText,
+    title: 'كتابة السيرة الذاتية',
+    description: 'صياغة احترافية لسيرتك الذاتية تبرز مهاراتك وخبراتك.',
+    color: 'primary',
+  },
+  {
+    icon: Linkedin,
+    title: 'تحسين ملف LinkedIn',
+    description: 'تحسين ملفك الشخصي لجذب أفضل الفرص المهنية.',
+    color: 'accent',
+  },
+  {
+    icon: Sparkles,
+    title: 'منشئ السيرة الذاتية بالذكاء الاصطناعي',
+    description: 'أنشئ سيرة ذاتية متميزة في دقائق باستخدام الذكاء الاصطناعي.',
+    color: 'secondary',
+  },
 ];
 
+
 export const whyChooseUsReasons = [
-  { title: 'Strategy', description: 'Data-driven strategies that ensure every digital touchpoint is optimized for success.' },
-  { title: 'Creativity', description: 'Innovative and bold creative solutions that capture attention and drive engagement.' },
-  { title: 'ROI', description: 'A relentless focus on delivering measurable return on investment for all our partners.' },
-  { title: 'Engineering', description: 'Robust, scalable, and secure applications built with cutting-edge technology.' },
-  { title: 'Fast Execution', description: 'Agile development and project management for rapid delivery without compromising quality.' },
+  {
+    icon: CheckCircle,
+    title: 'Strategy', 
+    description: 'Data-driven strategies that ensure every digital touchpoint is optimized for success.' 
+  },
+  {
+    icon: CheckCircle,
+    title: 'Creativity', 
+    description: 'Innovative and bold creative solutions that capture attention and drive engagement.' 
+  },
+  {
+    icon: CheckCircle,
+    title: 'ROI', 
+    description: 'A relentless focus on delivering measurable return on investment for all our partners.' 
+  },
+  {
+    icon: CheckCircle,
+    title: 'Engineering', 
+    description: 'Robust, scalable, and secure applications built with cutting-edge technology.' 
+  },
+  {
+    icon: CheckCircle,
+    title: 'Fast Execution', 
+    description: 'Agile development and project management for rapid delivery without compromising quality.' 
+  },
 ];
 
 export const xfuseStudioServices = [

@@ -19,7 +19,7 @@ export default function WhyChooseUs() {
             <Card key={reason.title} className="text-center">
               <CardHeader>
                 <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary">
-                  <CheckCircle className="h-6 w-6" />
+                  <reason.icon className="h-6 w-6" />
                 </div>
                 <CardTitle className="font-headline text-xl">{reason.title}</CardTitle>
               </CardHeader>
