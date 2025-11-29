@@ -1,33 +1,112 @@
-import { whyChooseUsReasons } from '@/lib/data';
+"use client";
+
+import { useTranslations } from 'next-intl';
+import {
+  BarChart,
+  Palette,
+  Cog,
+  Lightbulb,
+  Zap,
+  Handshake,
+  Rocket,
+} from 'lucide-react';
 import { AnimatedSection } from '@/components/shared/animated-section';
-import { CheckCircle } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
+const iconMap = {
+  '1': BarChart,
+  '2': Palette,
+  '3': Cog,
+  '4': Lightbulb,
+  '5': Zap,
+  '6': Handshake,
+  '7': Rocket,
+};
+
+const iconColors = [
+  'text-primary',
+  'text-accent',
+  'text-chart-3',
+  'text-primary',
+  'text-accent',
+  'text-chart-3',
+  'text-primary',
+];
+
 export default function WhyChooseUs() {
+  const t = useTranslations('whyChooseUs');
+  const features = [
+    {
+      id: '1',
+      title: t('feature1.title'),
+      description: t('feature1.description'),
+    },
+    {
+      id: '2',
+      title: t('feature2.title'),
+      description: t('feature2.description'),
+    },
+    {
+      id: '3',
+      title: t('feature3.title'),
+      description: t('feature3.description'),
+    },
+    {
+      id: '4',
+      title: t('feature4.title'),
+      description: t('feature4.description'),
+    },
+    {
+      id: '5',
+      title: t('feature5.title'),
+      description: t('feature5.description'),
+    },
+    {
+      id: '6',
+      title: t('feature6.title'),
+      description: t('feature6.description'),
+    },
+    {
+      id: '7',
+      title: t('feature7.title'),
+      description: t('feature7.description'),
+    },
+  ];
+
   return (
     <AnimatedSection className="bg-secondary/20">
       <div className="container">
         <div className="mb-12 text-center">
-          <h2 className="font-headline text-3xl font-bold md:text-4xl">Why Choose XFUSE?</h2>
-          <p className="mx-auto mt-4 max-w-2xl text-lg text-muted-foreground">
-            We combine expertise with a passion for innovation to deliver exceptional results that drive your business forward.
+          <h2 className="font-headline text-3xl font-bold md:text-4xl">
+            {t('title')}
+          </h2>
+          <p className="mx-auto mt-4 max-w-3xl text-lg text-muted-foreground">
+            {t('subtitle')}
           </p>
         </div>
 
         <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
-          {whyChooseUsReasons.map((reason) => (
-            <Card key={reason.title} className="text-center">
-              <CardHeader>
-                <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary">
-                  <reason.icon className="h-6 w-6" />
-                </div>
-                <CardTitle className="font-headline text-xl">{reason.title}</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-muted-foreground">{reason.description}</p>
-              </CardContent>
-            </Card>
-          ))}
+          {features.map((feature, index) => {
+            const Icon = iconMap[feature.id as keyof typeof iconMap] || BarChart;
+            const colorClass = iconColors[index % iconColors.length];
+            return (
+              <Card key={feature.title}>
+                <CardHeader>
+                  <div className="flex items-center gap-4">
+                    <div className={`flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 ${colorClass}`}>
+                      <Icon className="h-6 w-6" />
+                    </div>
+                    <CardTitle className="font-headline text-xl">
+                      {feature.title}
+                    </CardTitle>
+                  </div>
+                </CardHeader>
+                <CardContent>
+                  <p className="text-muted-foreground">{feature.description}</p>
+                </CardContent>
+              </Card>
+            );
+          })}
         </div>
       </div>
     </AnimatedSection>

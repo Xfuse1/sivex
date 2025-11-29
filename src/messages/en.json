@@ -39,6 +39,38 @@
     "teamText2": "We are united by one passion:",
     "teamText3": "Building meaningful work that delivers real results and lasting impact."
   },
+  "whyChooseUs": {
+    "title": "Why XFuse?",
+    "subtitle": "We don’t just build digital products — we build growth engines for your business.",
+    "feature1": {
+      "title": "Data-Driven Strategy",
+      "description": "We rely on deep data analysis to understand your audience and customer behavior, designing solutions backed by numbers to ensure measurable results."
+    },
+    "feature2": {
+      "title": "High-End UI/UX",
+      "description": "We deliver polished designs that combine beauty, simplicity, and flow, with a calculated user experience that makes your brand premium and professional."
+    },
+    "feature3": {
+      "title": "Strong Engineering",
+      "description": "We build fast, secure, and scalable websites and applications using the latest technologies (Next.js, React, Supabase, Firebase, WhatsApp API…)."
+    },
+    "feature4": {
+      "title": "Creative & Technical Marketing",
+      "description": "Modern marketing strategies based on AI, impactful content creation, and paid ads that achieve the highest possible return on investment (ROAS)."
+    },
+    "feature5": {
+      "title": "Automation That Saves Time",
+      "description": "We automate important stages of your work: Follow-ups, booking, messaging, order processing, and CRM. Our goal: reduce effort + increase productivity."
+    },
+    "feature6": {
+      "title": "Partner, Not Vendor",
+      "description": "We work as a success partner, not a service provider. We listen… analyze… execute… and follow up with you until you see real results on the ground."
+    },
+    "feature7": {
+      "title": "Fast Execution Without Compromising Quality",
+      "description": "Speed in delivery + high quality in every detail. A final product ready for growth."
+    }
+  },
   "services": {
     "title": "Our Services",
     "subtitle": "A complete suite of marketing, web, and career services tailored to your business.",
