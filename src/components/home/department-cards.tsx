@@ -19,8 +19,8 @@ const borderColors = [
 export default function DepartmentCards() {
   const t = useTranslations('departments');
   const depts = [
-    { name: t('studioTitle'), description: t('studioDescription'), link: '/studio', external: false },
-    { name: t('marketingTitle'), description: t('marketingDescription'), link: '/marketing', external: false },
+    { name: t('studioTitle'), description: t('studioDescription'), link: 'https://studio--studio-6644269024-634e3.us-central1.hosted.app/', external: true },
+    { name: t('marketingTitle'), description: t('marketingDescription'), link: 'https://studio--studio-6644269024-634e3.us-central1.hosted.app/', external: true },
     { name: t('cveeezTitle'), description: t('cveeezDescription'), link: 'https://cveeez01.vercel.app/', external: true },
   ];
 
