@@ -3,22 +3,11 @@
 import { motion } from 'framer-motion';
 import { ChevronDown } from 'lucide-react';
 import FloatingShape from '@/components/shared/floating-shape';
-import Ballpit from '../Ballpit';
 import BlurText from '../shared/BlurText';
 
 export default function Hero() {
   return (
     <section className="relative h-screen w-full overflow-hidden">
-      <div className="absolute inset-0 z-0">
-        <Ballpit
-          // colors={[ '#0B1E3B', '#2D7FE3', '#FF6B6B' ]}
-          gravity={0.1}
-          friction={0.9}
-          wallBounce={0.9}
-          followCursor={true}
-        />
-        <div className="absolute inset-0 bg-background/70" />
-      </div>
       <div className="container relative z-10 flex h-full flex-col items-center justify-center text-center">
         <motion.div
           initial={{ opacity: 0, y: 50 }}

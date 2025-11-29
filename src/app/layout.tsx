@@ -4,6 +4,7 @@ import { Toaster } from '@/components/ui/toaster';
 import Header from '@/components/layout/header';
 import Footer from '@/components/layout/footer';
 import { ThemeProvider } from '@/components/theme-provider';
+import Ballpit from '@/components/Ballpit';
 
 export const metadata: Metadata = {
   title: 'Xfuse Unified',
@@ -32,8 +33,17 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange
         >
+          <div className="fixed inset-0 z-[-1]">
+            <Ballpit
+              gravity={0.1}
+              friction={0.9}
+              wallBounce={0.9}
+              followCursor={true}
+            />
+            <div className="absolute inset-0 bg-background/70" />
+          </div>
           <Header />
-          <main className="min-h-screen">{children}</main>
+          <main className="min-h-screen relative z-10">{children}</main>
           <Footer />
           <Toaster />
         </ThemeProvider>
