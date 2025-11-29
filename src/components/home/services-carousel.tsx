@@ -58,7 +58,7 @@ const ServiceCarousel = ({ services, color, id }: { services: any[], color: stri
           {services.map((service, index) => (
             <motion.div
               key={`${id}-${index}`}
-              className="min-w-0 flex-shrink-0 flex-grow-0 basis-[80%] pl-4 md:basis-1/2 lg:basis-1/3"
+              className="min-w-0 flex-shrink-0 flex-grow-0 basis-[90%] pl-4 md:basis-1/2 lg:basis-1/3"
               custom={index}
               initial="offscreen"
               whileInView="onscreen"
@@ -156,9 +156,9 @@ export default function ServicesTabs() {
                 </div>
 
                 <Tabs defaultValue="studio" className="w-full">
-                    <TabsList className="mb-12 grid w-full grid-cols-1 md:grid-cols-3">
+                    <TabsList className="mb-12 flex h-auto flex-col md:flex-row">
                         {serviceCategories.map(cat => (
-                           <TabsTrigger key={cat.id} value={cat.id}>{t(cat.titleKey)}</TabsTrigger>
+                           <TabsTrigger key={cat.id} value={cat.id} className="w-full md:w-auto">{t(cat.titleKey)}</TabsTrigger>
                         ))}
                     </TabsList>
 
