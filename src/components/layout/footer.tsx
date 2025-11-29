@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Code, Bot, Mail, MessageSquare } from 'lucide-react';
+import { Bot, Mail, MessageSquare } from 'lucide-react';
 import Image from 'next/image';
 
 export default function Footer() {
@@ -14,8 +14,8 @@ export default function Footer() {
 
   return (
     <footer className="border-t border-border/40 bg-background/95">
-      <div className="container mx-auto max-w-6xl py-12 text-center">
-        <div className="grid grid-cols-1 gap-8 text-center md:grid-cols-3">
+      <div className="container mx-auto max-w-6xl py-12">
+        <div className="grid grid-cols-1 gap-8 text-center md:grid-cols-3 md:text-left">
           <div className="flex flex-col items-center gap-4 md:items-start">
             <Link href="/" className="flex items-center gap-2 font-headline text-lg font-bold">
               {/* TODO: Replace with your logo */}
@@ -27,7 +27,7 @@ export default function Footer() {
             </p>
           </div>
 
-          <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 md:col-span-2">
+          <div className="grid grid-cols-1 gap-8 sm:grid-cols-3 md:col-span-2">
             <div className="flex flex-col items-center gap-3 md:items-start">
               <h4 className="font-semibold">Navigate</h4>
               {navLinks.map((link) => (
