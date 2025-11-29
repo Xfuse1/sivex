@@ -27,7 +27,7 @@ export default function DepartmentCards() {
 
   return (
     <AnimatedSection className="bg-secondary/20">
-      <div className="container mx-auto max-w-6xl">
+      <div className="container mx-auto max-w-6xl text-center">
         <div className="mx-auto grid grid-cols-1 gap-8 md:grid-cols-3 place-items-center">
           {depts.map((dept, index) => {
             const color = borderColors[index % borderColors.length];
@@ -40,7 +40,7 @@ export default function DepartmentCards() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.3 }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
-                className="h-full max-w-sm"
+                className="h-full w-full max-w-sm"
               >
                 <ElectricBorder
                   className="h-full"

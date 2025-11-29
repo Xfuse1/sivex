@@ -145,7 +145,7 @@ export default function ServicesTabs() {
 
     return (
         <AnimatedSection>
-            <div className="container max-w-6xl text-center">
+            <div className="container mx-auto max-w-6xl text-center">
                 <div className="mb-12">
                     <h2 className="font-headline text-3xl font-bold md:text-4xl">
                         {t('title')}

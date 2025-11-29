@@ -66,7 +66,7 @@ export default function WhyXfuse() {
 
   return (
     <AnimatedSection id="why-xfuse">
-      <div className="container mx-auto max-w-5xl px-4 text-center">
+      <div className="container mx-auto max-w-6xl text-center">
         <h2 className="mb-4 font-headline text-3xl font-bold md:text-4xl">
           {t('title')}
         </h2>
@@ -74,11 +74,11 @@ export default function WhyXfuse() {
           {t('subtitle')}
         </p>
 
-        <div className="grid grid-cols-1 justify-items-center gap-8 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mx-auto grid grid-cols-1 justify-items-center gap-8 md:grid-cols-2 lg:grid-cols-3">
           {features.map((feature, i) => (
             <motion.div
               key={feature.titleKey}
-              className="w-full max-w-xs"
+              className="w-full max-w-sm"
               custom={i}
               initial="offscreen"
               whileInView="onscreen"

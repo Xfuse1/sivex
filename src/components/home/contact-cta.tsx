@@ -10,8 +10,8 @@ export default function ContactCta() {
   const whatsappUrl = "https://wa.me/201508557715?text=Hello%2C%20I'd%20like%20to%20chat%20about%20your%20services.";
   return (
     <AnimatedSection>
-      <div className="container mx-auto max-w-4xl">
-        <div className="text-center">
+      <div className="container mx-auto max-w-6xl text-center">
+        <div className="">
           <h1 className="font-headline text-4xl font-bold md:text-6xl">{t('title')}</h1>
           <p className="mt-6 text-lg text-muted-foreground">
             {t('subtitle')}

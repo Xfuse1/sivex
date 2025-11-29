@@ -10,7 +10,7 @@ export default function Hero() {
   const t = useTranslations('hero');
   return (
     <section className="relative h-screen w-full overflow-hidden">
-      <div className="container relative z-10 flex h-full flex-col items-center justify-center text-center">
+      <div className="container relative z-10 mx-auto flex h-full max-w-5xl flex-col items-center justify-center px-4 text-center">
         <motion.div
           initial={{ opacity: 0, y: 50 }}
           animate={{ opacity: 1, y: 0 }}
