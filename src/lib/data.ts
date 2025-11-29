@@ -2,6 +2,7 @@ import { Megaphone, Paintbrush, PenTool, BarChart, Bot, Mail, Globe, Server, Set
 
 export const navLinks = [
   { name: 'Home', href: '/' },
+  { name: 'About Us', href: '/about' },
   { name: 'XFUSE Studio', href: '/studio' },
   { name: 'XFUSE Marketing', href: '/marketing' },
   { name: 'CVEEEZ', href: '/cveeez' },
