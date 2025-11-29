@@ -12,6 +12,7 @@ import {
 } from 'lucide-react';
 import { AnimatedSection } from '@/components/shared/animated-section';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { cn } from '@/lib/utils';
 
 const iconMap = {
   '1': BarChart,
@@ -23,14 +24,14 @@ const iconMap = {
   '7': Rocket,
 };
 
-const iconColors = [
-  'text-primary',
-  'text-accent',
-  'text-chart-3',
-  'text-primary',
-  'text-accent',
-  'text-chart-3',
-  'text-primary',
+const iconStyles = [
+    { class: 'text-primary', shadow: 'shadow-[0_8px_30px_rgb(var(--primary-hsl)/0.2)]' },
+    { class: 'text-accent', shadow: 'shadow-[0_8px_30px_rgb(var(--accent-hsl)/0.2)]' },
+    { class: 'text-chart-3', shadow: 'shadow-[0_8px_30px_rgb(var(--chart-3-hsl)/0.2)]' },
+    { class: 'text-primary', shadow: 'shadow-[0_8px_30px_rgb(var(--primary-hsl)/0.2)]' },
+    { class: 'text-accent', shadow: 'shadow-[0_8px_30px_rgb(var(--accent-hsl)/0.2)]' },
+    { class: 'text-chart-3', shadow: 'shadow-[0_8px_30px_rgb(var(--chart-3-hsl)/0.2)]' },
+    { class: 'text-primary', shadow: 'shadow-[0_8px_30px_rgb(var(--primary-hsl)/0.2)]' },
 ];
 
 export default function WhyChooseUs() {
@@ -88,12 +89,12 @@ export default function WhyChooseUs() {
         <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
           {features.map((feature, index) => {
             const Icon = iconMap[feature.id as keyof typeof iconMap] || BarChart;
-            const colorClass = iconColors[index % iconColors.length];
+            const style = iconStyles[index % iconStyles.length];
             return (
-              <Card key={feature.title}>
+              <Card key={feature.title} className={cn('transition-transform duration-300 hover:-translate-y-2', style.shadow)}>
                 <CardHeader>
                   <div className="flex items-center gap-4">
-                    <div className={`flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 ${colorClass}`}>
+                    <div className={cn('flex h-12 w-12 items-center justify-center rounded-full bg-background/50', style.class)}>
                       <Icon className="h-6 w-6" />
                     </div>
                     <CardTitle className="font-headline text-xl">
