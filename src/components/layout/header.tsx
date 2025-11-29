@@ -28,6 +28,7 @@ export default function Header() {
         <nav className="hidden items-center gap-6 md:flex">
           <Link href="/" className={cn('text-sm font-medium transition-colors hover:text-primary', pathname === '/' ? 'text-primary' : 'text-muted-foreground')}>{t('home')}</Link>
           <Link href="/about" className={cn('text-sm font-medium transition-colors hover:text-primary', pathname === '/about' ? 'text-primary' : 'text-muted-foreground')}>{t('about')}</Link>
+          <Link href="/#why-xfuse" className={cn('text-sm font-medium transition-colors hover:text-primary', pathname.includes('#why-xfuse') ? 'text-primary' : 'text-muted-foreground')}>{t('whyXfuse')}</Link>
           <Link href="/services" className={cn('text-sm font-medium transition-colors hover:text-primary', pathname === '/services' ? 'text-primary' : 'text-muted-foreground')}>{t('services')}</Link>
           <Link href="/contact" className={cn('text-sm font-medium transition-colors hover:text-primary', pathname === '/contact' ? 'text-primary' : 'text-muted-foreground')}>{t('contact')}</Link>
         </nav>
@@ -51,6 +52,7 @@ export default function Header() {
           <nav className="flex flex-col gap-4">
             <Link href="/" onClick={() => setIsOpen(false)} className={cn('text-lg font-medium transition-colors hover:text-primary', pathname === '/' ? 'text-primary' : 'text-foreground')}>{t('home')}</Link>
             <Link href="/about" onClick={() => setIsOpen(false)} className={cn('text-lg font-medium transition-colors hover:text-primary', pathname === '/about' ? 'text-primary' : 'text-foreground')}>{t('about')}</Link>
+             <Link href="/#why-xfuse" onClick={() => setIsOpen(false)} className={cn('text-lg font-medium transition-colors hover:text-primary', pathname.includes('#why-xfuse') ? 'text-primary' : 'text-foreground')}>{t('whyXfuse')}</Link>
             <Link href="/services" onClick={() => setIsOpen(false)} className={cn('text-lg font-medium transition-colors hover:text-primary', pathname === '/services' ? 'text-primary' : 'text-foreground')}>{t('services')}</Link>
             <Link href="/contact" onClick={() => setIsOpen(false)} className={cn('text-lg font-medium transition-colors hover:text-primary', pathname === '/contact' ? 'text-primary' : 'text-foreground')}>{t('contact')}</Link>
           </nav>
