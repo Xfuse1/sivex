@@ -4,8 +4,10 @@ import { motion } from 'framer-motion';
 import { ChevronDown } from 'lucide-react';
 import FloatingShape from '@/components/shared/floating-shape';
 import BlurText from '../shared/BlurText';
+import { useTranslations } from 'next-intl';
 
 export default function Hero() {
+  const t = useTranslations('hero');
   return (
     <section className="relative h-screen w-full overflow-hidden">
       <div className="container relative z-10 flex h-full flex-col items-center justify-center text-center">
@@ -22,7 +24,7 @@ export default function Hero() {
           className="relative z-10 font-headline text-4xl font-bold leading-tight tracking-tighter md:text-6xl lg:text-7xl"
         >
           <BlurText
-            text="We Build Digital Experiences That Grow Your Business."
+            text={t('title')}
             delay={100}
             animateBy="words"
             direction="top"
@@ -36,7 +38,7 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.4, ease: 'easeOut' }}
           className="relative z-10 mt-6 max-w-2xl text-lg text-muted-foreground"
         >
-          Unifying web development, marketing, and recruitment under one roof to create seamless, high-impact digital solutions.
+          {t('subtitle')}
         </motion.p>
       </div>
 

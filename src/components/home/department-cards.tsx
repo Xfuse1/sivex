@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
+import { useTranslations } from 'next-intl';
 
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { departments } from '@/lib/data';
@@ -17,11 +18,18 @@ const borderColors = [
 ];
 
 export default function DepartmentCards() {
+  const t = useTranslations('departments');
+  const depts = [
+    { name: t('studioTitle'), description: t('studioDescription'), link: '/studio' },
+    { name: t('marketingTitle'), description: t('marketingDescription'), link: '/marketing' },
+    { name: t('cveeezTitle'), description: t('cveeezDescription'), link: '/cveeez' },
+  ];
+
   return (
     <AnimatedSection className="bg-secondary/20">
       <div className="container">
         <div className="grid grid-cols-1 gap-8 md:grid-cols-3 md:justify-items-center">
-          {departments.map((dept, index) => {
+          {depts.map((dept, index) => {
             const color = borderColors[index % borderColors.length];
             const isAccent = color.includes('accent');
             
@@ -59,7 +67,7 @@ export default function DepartmentCards() {
                       className="hover:opacity-80 border"
                       >
                         <Link href={dept.link}>
-                          Learn More <ArrowRight className="ml-2 h-4 w-4" />
+                          {t('learnMore')} <ArrowRight className="ms-2 h-4 w-4" />
                         </Link>
                       </Button>
                     </div>

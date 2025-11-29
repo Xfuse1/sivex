@@ -1,25 +1,23 @@
 import { AnimatedSection } from '@/components/shared/animated-section';
 import SpotlightCard from '../shared/SpotlightCard';
 import { Target, Eye, Users } from 'lucide-react';
+import { useTranslations } from 'next-intl';
 
 export default function About() {
+  const t = useTranslations('about');
   return (
     <AnimatedSection>
       <div className="container mx-auto max-w-5xl text-center">
         <h2 className="mb-8 font-headline text-3xl font-bold md:text-4xl">
-          About XFuse Group
+          {t('title')}
         </h2>
 
         <p className="mb-6 text-lg text-muted-foreground md:text-xl">
-          At XFuse Group, we transform ideas into a fully integrated digital
-          reality.
+          {t('subtitle1')}
         </p>
 
         <p className="mb-12 text-lg text-muted-foreground">
-          We are a specialized group made up of three core divisions that work
-          seamlessly together to deliver complete digital solutions: Web
-          Development, Digital Marketing, and HR Tech &amp; Recruitment
-          Services.
+          {t('subtitle2')}
         </p>
 
         {/* Mission + Vision cards row, perfectly centered */}
@@ -31,19 +29,17 @@ export default function About() {
                 <Target className="h-8 w-8" />
               </div>
               <h3 className="mb-4 font-headline text-2xl font-bold">
-                Our Mission
+                {t('missionTitle')}
               </h3>
               <p className="mb-4 text-muted-foreground">
-                To create digital solutions that bring together: Quality, Speed,
-                Scalability, and Real Results.
+                {t('missionText1')}
               </p>
               <p className="mt-4 text-muted-foreground">
-                We don’t work as a service provider —{' '}
+                {t('missionText2')}{' '}
                 <strong className="text-foreground">
-                  we work as your Success Partner.
+                  {t('missionText3')}
                 </strong>{' '}
-                We listen… analyze… innovate… then build a product designed to
-                stand the test of time.
+                {t('missionText4')}
               </p>
             </div>
           </SpotlightCard>
@@ -55,17 +51,16 @@ export default function About() {
                 <Eye className="h-8 w-8" />
               </div>
               <h3 className="mb-4 font-headline text-2xl font-bold">
-                Our Vision
+                {t('visionTitle')}
               </h3>
               <p className="mb-4 text-muted-foreground">
-                To become the leading reference in transforming ideas into
-                successful digital products through:
+                {t('visionText1')}
               </p>
               <ul className="list-inside list-disc space-y-2 text-left text-muted-foreground">
-                <li>Advanced technology</li>
-                <li>Modern marketing strategies</li>
-                <li>Intelligent recruitment solutions</li>
-                <li>A specialized team that works as a partner</li>
+                <li>{t('visionListItem1')}</li>
+                <li>{t('visionListItem2')}</li>
+                <li>{t('visionListItem3')}</li>
+                <li>{t('visionListItem4')}</li>
               </ul>
             </div>
           </SpotlightCard>
@@ -79,17 +74,15 @@ export default function About() {
                 <Users className="h-8 w-8" />
               </div>
               <h3 className="mb-4 font-headline text-2xl font-bold">
-                Our Team
+                {t('teamTitle')}
               </h3>
               <p className="mb-6 text-muted-foreground">
-                The XFuse team is composed of: Developers, Marketers, Content
-                writers, Designers, Researchers, and HR specialists.
+                {t('teamText1')}
               </p>
               <p className="text-lg text-foreground">
-                We are united by one passion:{' '}
+                {t('teamText2')}{' '}
                 <strong className="font-semibold">
-                  Building meaningful work that delivers real results and
-                  lasting impact.
+                  {t('teamText3')}
                 </strong>
               </p>
             </div>

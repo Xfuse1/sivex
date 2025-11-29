@@ -1,13 +1,27 @@
 "use client";
 
 import React, { useEffect, useState } from 'react';
-import { services } from '@/lib/data';
+import { services as serviceData } from '@/lib/data';
 import { AnimatedSection } from '../shared/animated-section';
 import './services-carousel.css';
 import { cn } from '@/lib/utils';
+import { useTranslations } from 'next-intl';
 
 const ServicesCarousel = () => {
   const [isMobile, setIsMobile] = useState(false);
+  const t = useTranslations('services');
+
+  const services = [
+    { icon: serviceData[0].icon, title: t('social'), description: t('socialDesc'), color: 'primary' },
+    { icon: serviceData[1].icon, title: t('ads'), description: t('adsDesc'), color: 'accent' },
+    { icon: serviceData[2].icon, title: t('content'), description: t('contentDesc'), color: 'secondary' },
+    { icon: serviceData[3].icon, title: t('webDev'), description: t('webDevDesc'), color: 'primary' },
+    { icon: serviceData[4].icon, title: t('webApps'), description: t('webAppsDesc'), color: 'accent' },
+    { icon: serviceData[5].icon, title: t('automation'), description: t('automationDesc'), color: 'secondary' },
+    { icon: serviceData[6].icon, title: t('cv'), description: t('cvDesc'), color: 'primary' },
+    { icon: serviceData[7].icon, title: t('linkedin'), description: t('linkedinDesc'), color: 'accent' },
+    { icon: serviceData[8].icon, title: t('aiBuilder'), description: t('aiBuilderDesc'), color: 'secondary' },
+  ];
 
   useEffect(() => {
     const checkMobile = () => {
@@ -31,14 +45,12 @@ const ServicesCarousel = () => {
       toggle.addEventListener('click', classToggle);
     }
     
-    // Auto-start animation on desktop
     if (window.innerWidth >= 768) {
         const contentEl = document.querySelector('.icon-cards__content');
         if (contentEl) {
             contentEl.classList.add('step-animation');
         }
     }
-
 
     return () => {
       window.removeEventListener('resize', checkMobile);
@@ -48,10 +60,8 @@ const ServicesCarousel = () => {
     };
   }, []);
 
-  // We need to duplicate services to have enough cards for a smooth looping animation on desktop
   const duplicatedServices = [...services, ...services, ...services];
   
-  // Define the number of cards to show in the carousel
   const cardsToShow = 9;
   const angle = 360 / cardsToShow;
 
@@ -60,10 +70,10 @@ const ServicesCarousel = () => {
       <div className="container text-center">
         <div className="mb-12">
           <h2 className="font-headline text-3xl font-bold md:text-4xl">
-            Our Services
+            {t('title')}
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-lg text-muted-foreground">
-            A complete suite of marketing, web, and career services tailored to your business.
+            {t('subtitle')}
           </p>
         </div>
 
@@ -93,7 +103,6 @@ const ServicesCarousel = () => {
             </figure>
         </div>
 
-        {/* This toggle is hidden but kept for functionality */}
         <div className="checkbox" style={{ display: 'none' }}>
           <input className="d-none" id="toggle-animation" type="checkbox" defaultChecked />
           <label className="checkbox__checkbox" htmlFor="toggle-animation"></label>

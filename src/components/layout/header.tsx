@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { Menu, X, Code } from 'lucide-react';
 import { useState } from 'react';
 import { usePathname } from 'next/navigation';
+import { useTranslations } from 'next-intl';
 
 import { Button } from '@/components/ui/button';
 import { navLinks } from '@/lib/data';
@@ -14,6 +15,7 @@ import { LanguageToggle } from '../language-toggle';
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
   const pathname = usePathname();
+  const t = useTranslations('nav');
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
@@ -24,24 +26,16 @@ export default function Header() {
         </Link>
 
         <nav className="hidden items-center gap-6 md:flex">
-          {navLinks.map((link) => (
-            <Link
-              key={link.href}
-              href={link.href}
-              className={cn(
-                'text-sm font-medium transition-colors hover:text-primary',
-                pathname === link.href ? 'text-primary' : 'text-muted-foreground'
-              )}
-            >
-              {link.name}
-            </Link>
-          ))}
+          <Link href="/" className={cn('text-sm font-medium transition-colors hover:text-primary', pathname === '/' ? 'text-primary' : 'text-muted-foreground')}>{t('home')}</Link>
+          <Link href="/about" className={cn('text-sm font-medium transition-colors hover:text-primary', pathname === '/about' ? 'text-primary' : 'text-muted-foreground')}>{t('about')}</Link>
+          <Link href="/services" className={cn('text-sm font-medium transition-colors hover:text-primary', pathname === '/services' ? 'text-primary' : 'text-muted-foreground')}>{t('services')}</Link>
+          <Link href="/contact" className={cn('text-sm font-medium transition-colors hover:text-primary', pathname === '/contact' ? 'text-primary' : 'text-muted-foreground')}>{t('contact')}</Link>
         </nav>
 
         <div className="hidden items-center gap-2 md:flex">
           <LanguageToggle />
           <Button asChild>
-            <Link href="/contact">Start a Project</Link>
+            <Link href="/contact">{t('cta')}</Link>
           </Button>
         </div>
 
@@ -55,25 +49,16 @@ export default function Header() {
       {isOpen && (
         <div className="container absolute grid gap-4 bg-background pb-4 md:hidden">
           <nav className="flex flex-col gap-4">
-            {navLinks.map((link) => (
-              <Link
-                key={link.href}
-                href={link.href}
-                onClick={() => setIsOpen(false)}
-                className={cn(
-                  'text-lg font-medium transition-colors hover:text-primary',
-                  pathname === link.href ? 'text-primary' : 'text-foreground'
-                )}
-              >
-                {link.name}
-              </Link>
-            ))}
+            <Link href="/" onClick={() => setIsOpen(false)} className={cn('text-lg font-medium transition-colors hover:text-primary', pathname === '/' ? 'text-primary' : 'text-foreground')}>{t('home')}</Link>
+            <Link href="/about" onClick={() => setIsOpen(false)} className={cn('text-lg font-medium transition-colors hover:text-primary', pathname === '/about' ? 'text-primary' : 'text-foreground')}>{t('about')}</Link>
+            <Link href="/services" onClick={() => setIsOpen(false)} className={cn('text-lg font-medium transition-colors hover:text-primary', pathname === '/services' ? 'text-primary' : 'text-foreground')}>{t('services')}</Link>
+            <Link href="/contact" onClick={() => setIsOpen(false)} className={cn('text-lg font-medium transition-colors hover:text-primary', pathname === '/contact' ? 'text-primary' : 'text-foreground')}>{t('contact')}</Link>
           </nav>
           <div className="flex items-center gap-4">
             <LanguageToggle />
           </div>
           <Button asChild>
-            <Link href="/contact" onClick={() => setIsOpen(false)}>Start a Project</Link>
+            <Link href="/contact" onClick={() => setIsOpen(false)}>{t('cta')}</Link>
           </Button>
         </div>
       )}

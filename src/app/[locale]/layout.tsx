@@ -33,7 +33,7 @@ export default async function LocaleLayout({
         />
       </head>
       <body className="font-body antialiased selection:bg-primary/40 selection:text-foreground">
-        <NextIntlClientProvider messages={messages}>
+        <NextIntlClientProvider locale={locale} messages={messages}>
           <ThemeProvider
             attribute="class"
             defaultTheme="dark"
