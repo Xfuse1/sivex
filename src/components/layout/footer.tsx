@@ -3,6 +3,7 @@ import { Code, Bot, Mail, MessageSquare } from 'lucide-react';
 import { navLinks } from '@/lib/data';
 
 export default function Footer() {
+  const whatsappUrl = "https://wa.me/201508557715?text=Hello%2C%20I'd%20like%20to%20chat%20about%20your%20services.";
   return (
     <footer className="border-t border-border/40 bg-background/95">
       <div className="container py-12">
@@ -36,7 +37,7 @@ export default function Footer() {
                 <Mail className="h-4 w-4" />
                 <span>Email</span>
               </a>
-              <a href="#" className="flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-primary">
+              <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-primary">
                  <MessageSquare className="h-4 w-4" />
                  <span>WhatsApp</span>
               </a>

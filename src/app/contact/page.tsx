@@ -5,6 +5,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { Button } from '@/components/ui/button';
 
 export default function ContactPage() {
+  const whatsappUrl = "https://wa.me/201508557715?text=Hello%2C%20I'd%20like%20to%20chat%20about%20your%20services.";
   return (
     <AnimatedSection className="pt-24 md:pt-32">
       <div className="container">
@@ -43,7 +44,7 @@ export default function ContactPage() {
                   </a>
                 </Button>
                 <Button asChild variant="outline" className="w-full justify-start text-left">
-                  <a href="#">
+                  <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
                     <MessageSquare className="mr-3 h-5 w-5 text-primary" />
                      <div>
                         <p className="font-semibold">WhatsApp</p>

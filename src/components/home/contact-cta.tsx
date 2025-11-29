@@ -5,6 +5,7 @@ import { Button } from '@/components/ui/button';
 import { AnimatedSection } from '@/components/shared/animated-section';
 
 export default function ContactCta() {
+  const whatsappUrl = "https://wa.me/201508557715?text=Hello%2C%20I'd%20like%20to%20chat%20about%20your%20services.";
   return (
     <AnimatedSection>
       <div className="container text-center">
@@ -19,7 +20,7 @@ export default function ContactCta() {
             <Link href="/contact">Start a Project</Link>
           </Button>
           <Button asChild size="lg" variant="outline" className="bg-accent text-accent-foreground hover:bg-accent/90 hover:text-accent-foreground">
-            <a href="#">
+            <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
               <MessageSquare className="mr-2 h-5 w-5" />
               Chat on WhatsApp
             </a>
