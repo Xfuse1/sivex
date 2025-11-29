@@ -3,7 +3,6 @@ import '../globals.css';
 import { Toaster } from '@/components/ui/toaster';
 import Header from '@/components/layout/header';
 import Footer from '@/components/layout/footer';
-import { ThemeProvider } from '@/components/theme-provider';
 import Ballpit from '@/components/Ballpit';
 import { NextIntlClientProvider, useMessages } from 'next-intl';
 
@@ -22,7 +21,7 @@ export default function LocaleLayout({
   const messages = useMessages();
 
   return (
-    <html lang={locale} dir={locale === 'ar' ? 'rtl' : 'ltr'} suppressHydrationWarning>
+    <html lang={locale} dir={locale === 'ar' ? 'rtl' : 'ltr'} className="dark">
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
@@ -33,12 +32,6 @@ export default function LocaleLayout({
       </head>
       <body className="font-body antialiased selection:bg-primary/40 selection:text-foreground">
         <NextIntlClientProvider locale={locale} messages={messages}>
-          <ThemeProvider
-            attribute="class"
-            defaultTheme="dark"
-            enableSystem
-            disableTransitionOnChange
-          >
             <div className="fixed inset-0 z-[-1]">
               <Ballpit
                 gravity={0.1}
@@ -52,7 +45,6 @@ export default function LocaleLayout({
             <main className="min-h-screen relative z-10">{children}</main>
             <Footer />
             <Toaster />
-          </ThemeProvider>
         </NextIntlClientProvider>
       </body>
     </html>

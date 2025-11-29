@@ -9,7 +9,6 @@ import { useTranslations } from 'next-intl';
 import { Button } from '@/components/ui/button';
 import { navLinks } from '@/lib/data';
 import { cn } from '@/lib/utils';
-import { ThemeToggle } from '../theme-toggle';
 import { LanguageToggle } from '../language-toggle';
 
 export default function Header() {
@@ -35,7 +34,6 @@ export default function Header() {
 
         <div className="hidden items-center gap-2 md:flex">
           <LanguageToggle />
-          <ThemeToggle />
           <Button asChild>
             <Link href="/contact">{t('cta')}</Link>
           </Button>
@@ -43,7 +41,6 @@ export default function Header() {
 
         <div className="md:hidden flex gap-2">
           <LanguageToggle />
-          <ThemeToggle />
           <Button variant="ghost" size="icon" onClick={() => setIsOpen(!isOpen)}>
             {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
           </Button>
