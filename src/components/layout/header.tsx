@@ -35,12 +35,15 @@ export default function Header() {
 
         <div className="hidden items-center gap-2 md:flex">
           <LanguageToggle />
+          <ThemeToggle />
           <Button asChild>
             <Link href="/contact">{t('cta')}</Link>
           </Button>
         </div>
 
-        <div className="md:hidden">
+        <div className="md:hidden flex gap-2">
+          <LanguageToggle />
+          <ThemeToggle />
           <Button variant="ghost" size="icon" onClick={() => setIsOpen(!isOpen)}>
             {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
           </Button>
@@ -49,16 +52,14 @@ export default function Header() {
 
       {isOpen && (
         <div className="container absolute grid gap-4 bg-background pb-4 md:hidden">
-          <nav className="flex flex-col gap-4">
+          <nav className="flex flex-col gap-4 p-4">
             <Link href="/" onClick={() => setIsOpen(false)} className={cn('text-lg font-medium transition-colors hover:text-primary', pathname === '/' ? 'text-primary' : 'text-foreground')}>{t('home')}</Link>
             <Link href="/about" onClick={() => setIsOpen(false)} className={cn('text-lg font-medium transition-colors hover:text-primary', pathname === '/about' ? 'text-primary' : 'text-foreground')}>{t('about')}</Link>
             <Link href="/services" onClick={() => setIsOpen(false)} className={cn('text-lg font-medium transition-colors hover:text-primary', pathname === '/services' ? 'text-primary' : 'text-foreground')}>{t('services')}</Link>
              <Link href="/#why-xfuse" onClick={() => setIsOpen(false)} className={cn('text-lg font-medium transition-colors hover:text-primary', pathname.includes('#why-xfuse') ? 'text-primary' : 'text-foreground')}>{t('whyXfuse')}</Link>
             <Link href="/contact" onClick={() => setIsOpen(false)} className={cn('text-lg font-medium transition-colors hover:text-primary', pathname === '/contact' ? 'text-primary' : 'text-foreground')}>{t('contact')}</Link>
           </nav>
-          <div className="flex items-center gap-4">
-            <LanguageToggle />
-          </div>
+          
           <Button asChild>
             <Link href="/contact" onClick={() => setIsOpen(false)}>{t('cta')}</Link>
           </Button>
