@@ -74,7 +74,7 @@ const ServicesCarousel = () => {
                             <service.icon className="h-10 w-10" />
                         </div>
                         <h3 className="text-xl font-bold">{service.title}</h3>
-                        <p className="mt-2 text-sm text-background/80">
+                        <p className="mt-2 text-sm text-muted-foreground">
                             {service.description}
                         </p>
                     </div>
