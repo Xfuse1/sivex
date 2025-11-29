@@ -1,5 +1,6 @@
 import { AnimatedSection } from '@/components/shared/animated-section';
 import SpotlightCard from '../shared/SpotlightCard';
+import { Target, Eye, Users } from 'lucide-react';
 
 export default function About() {
   return (
@@ -25,38 +26,48 @@ export default function About() {
         <div className="mx-auto grid max-w-4xl grid-cols-1 gap-8 md:grid-cols-2 md:justify-items-center">
           {/* Mission card */}
           <SpotlightCard spotlightColor="hsla(var(--primary) / 0.15)">
-            <h3 className="mb-4 font-headline text-2xl font-bold">
-              ⭐ Our Mission
-            </h3>
-            <p className="mb-4 text-muted-foreground">
-              To create digital solutions that bring together: Quality, Speed,
-              Scalability, and Real Results.
-            </p>
-            <p className="mt-4 text-muted-foreground">
-              We don’t work as a service provider —{' '}
-              <strong className="text-foreground">
-                we work as your Success Partner.
-              </strong>{' '}
-              We listen… analyze… innovate… then build a product designed to
-              stand the test of time.
-            </p>
+            <div className="flex flex-col items-center text-center">
+              <div className="mb-4 rounded-full bg-primary/10 p-3 text-primary">
+                <Target className="h-8 w-8" />
+              </div>
+              <h3 className="mb-4 font-headline text-2xl font-bold">
+                Our Mission
+              </h3>
+              <p className="mb-4 text-muted-foreground">
+                To create digital solutions that bring together: Quality, Speed,
+                Scalability, and Real Results.
+              </p>
+              <p className="mt-4 text-muted-foreground">
+                We don’t work as a service provider —{' '}
+                <strong className="text-foreground">
+                  we work as your Success Partner.
+                </strong>{' '}
+                We listen… analyze… innovate… then build a product designed to
+                stand the test of time.
+              </p>
+            </div>
           </SpotlightCard>
 
           {/* Vision card */}
           <SpotlightCard spotlightColor="hsla(var(--accent) / 0.1)">
-            <h3 className="mb-4 font-headline text-2xl font-bold">
-              ⭐ Our Vision
-            </h3>
-            <p className="mb-4 text-muted-foreground">
-              To become the leading reference in transforming ideas into
-              successful digital products through:
-            </p>
-            <ul className="list-inside list-disc space-y-2 text-left text-muted-foreground">
-              <li>Advanced technology</li>
-              <li>Modern marketing strategies</li>
-              <li>Intelligent recruitment solutions</li>
-              <li>A specialized team that works as a partner</li>
-            </ul>
+             <div className="flex flex-col items-center text-center">
+              <div className="mb-4 rounded-full bg-accent/10 p-3 text-accent">
+                <Eye className="h-8 w-8" />
+              </div>
+              <h3 className="mb-4 font-headline text-2xl font-bold">
+                Our Vision
+              </h3>
+              <p className="mb-4 text-muted-foreground">
+                To become the leading reference in transforming ideas into
+                successful digital products through:
+              </p>
+              <ul className="list-inside list-disc space-y-2 text-left text-muted-foreground">
+                <li>Advanced technology</li>
+                <li>Modern marketing strategies</li>
+                <li>Intelligent recruitment solutions</li>
+                <li>A specialized team that works as a partner</li>
+              </ul>
+            </div>
           </SpotlightCard>
         </div>
 
@@ -64,8 +75,11 @@ export default function About() {
         <div className="mx-auto mt-8 max-w-4xl">
           <SpotlightCard>
             <div className="text-center">
+              <div className="mx-auto mb-4 flex w-fit rounded-full bg-secondary/50 p-3 text-foreground">
+                <Users className="h-8 w-8" />
+              </div>
               <h3 className="mb-4 font-headline text-2xl font-bold">
-                ⭐ Our Team
+                Our Team
               </h3>
               <p className="mb-6 text-muted-foreground">
                 The XFuse team is composed of: Developers, Marketers, Content
