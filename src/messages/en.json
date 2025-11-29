@@ -1,0 +1,82 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "contact": "Contact",
+    "cta": "Start a Project"
+  },
+  "hero": {
+    "title": "We Build Digital Experiences That Grow Your Business.",
+    "subtitle": "Unifying web development, marketing, and recruitment under one roof to create seamless, high-impact digital solutions."
+  },
+  "departments": {
+    "studioTitle": "XFUSE Studio",
+    "studioDescription": "High-end websites, web apps, automations, e-commerce, SEO, maintenance, and complex builds.",
+    "marketingTitle": "XFUSE Marketing",
+    "marketingDescription": "SMM, content creation, paid ads, market research, creative production, strategy, and customer journey optimization.",
+    "cveeezTitle": "CVEEEZ",
+    "cveeezDescription": "AI CV builder, job portal, recruitment services, e-commerce platform, and HR tools.",
+    "learnMore": "Learn More"
+  },
+  "about": {
+    "title": "About XFuse Group",
+    "subtitle1": "At XFuse Group, we transform ideas into a fully integrated digital reality.",
+    "subtitle2": "We are a specialized group made up of three core divisions that work seamlessly together to deliver complete digital solutions: Web Development, Digital Marketing, and HR Tech & Recruitment Services.",
+    "missionTitle": "Our Mission",
+    "missionText1": "To create digital solutions that bring together: Quality, Speed, Scalability, and Real Results.",
+    "missionText2": "We don’t work as a service provider —",
+    "missionText3": "we work as your Success Partner.",
+    "missionText4": "We listen… analyze… innovate… then build a product designed to stand the test of time.",
+    "visionTitle": "Our Vision",
+    "visionText1": "To become the leading reference in transforming ideas into successful digital products through:",
+    "visionListItem1": "Advanced technology",
+    "visionListItem2": "Modern marketing strategies",
+    "visionListItem3": "Intelligent recruitment solutions",
+    "visionListItem4": "A specialized team that works as a partner",
+    "teamTitle": "Our Team",
+    "teamText1": "The XFuse team is composed of: Developers, Marketers, Content writers, Designers, Researchers, and HR specialists.",
+    "teamText2": "We are united by one passion:",
+    "teamText3": "Building meaningful work that delivers real results and lasting impact."
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "A complete suite of marketing, web, and career services tailored to your business.",
+    "social": "Social Media Management",
+    "socialDesc": "Full management of your accounts to increase engagement and reach.",
+    "ads": "Paid Advertising",
+    "adsDesc": "Targeted ad campaigns to achieve the best return on investment.",
+    "content": "Content Creation",
+    "contentDesc": "Creative and engaging content that reflects your brand identity.",
+    "webDev": "Website Design & Development",
+    "webDevDesc": "Modern, responsive websites that enhance your digital presence.",
+    "webApps": "Web Apps & Dashboards",
+    "webAppsDesc": "Custom solutions to manage your business efficiently and easily.",
+    "automation": "Marketing & Technical Automation",
+    "automationDesc": "Automate repetitive tasks to increase productivity and focus on growth.",
+    "cv": "CV Writing",
+    "cvDesc": "Professional crafting of your CV to highlight your skills and experience.",
+    "linkedin": "LinkedIn Profile Optimization",
+    "linkedinDesc": "Optimize your personal profile to attract the best professional opportunities.",
+    "aiBuilder": "AI CV Builder",
+    "aiBuilderDesc": "Create a standout CV in minutes using artificial intelligence."
+  },
+  "contact": {
+    "title": "Let's Build Together",
+    "subtitle": "Have a project in mind or just want to say hello? We'd love to hear from you. Fill out the form below or reach out to us directly.",
+    "formTitle": "Send us a Message",
+    "formDescription": "We'll get back to you as soon as possible.",
+    "directTitle": "Direct Contact",
+    "directDescription": "For immediate inquiries.",
+    "email": "Email",
+    "whatsapp": "WhatsApp",
+    "whatsappDesc": "Chat with our team",
+    "nameLabel": "Name",
+    "namePlaceholder": "Your Name",
+    "emailLabel": "Email",
+    "emailPlaceholder": "your.email@example.com",
+    "messageLabel": "Message",
+    "messagePlaceholder": "How can we help you?",
+    "sendButton": "Send via WhatsApp"
+  }
+}
