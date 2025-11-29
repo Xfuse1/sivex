@@ -8,6 +8,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { departments } from '@/lib/data';
 import { AnimatedSection } from '@/components/shared/animated-section';
 import { Button } from '@/components/ui/button';
+import ElectricBorder from '../shared/ElectricBorder';
 
 export default function DepartmentCards() {
   return (
@@ -21,21 +22,31 @@ export default function DepartmentCards() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.3 }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
+              className="h-full"
             >
-              <Card className="flex h-full transform-gpu flex-col transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-primary/20">
-                <CardHeader>
-                  <CardTitle className="font-headline text-2xl">{dept.name}</CardTitle>
-                  <CardDescription>{dept.description}</CardDescription>
-                </CardHeader>
-                <CardContent className="flex-grow" />
-                <div className="p-6 pt-0">
-                  <Button asChild variant="link" className="p-0">
-                    <Link href={dept.link}>
-                      Learn More <ArrowRight className="ml-2 h-4 w-4" />
-                    </Link>
-                  </Button>
-                </div>
-              </Card>
+              <ElectricBorder
+                className="h-full"
+                color="hsl(var(--primary))"
+                speed={0.5}
+                chaos={0.3}
+                thickness={1}
+                style={{ borderRadius: 'var(--radius)' }}
+              >
+                <Card className="flex h-full transform-gpu flex-col transition-all duration-300">
+                  <CardHeader>
+                    <CardTitle className="font-headline text-2xl">{dept.name}</CardTitle>
+                    <CardDescription>{dept.description}</CardDescription>
+                  </CardHeader>
+                  <CardContent className="flex-grow" />
+                  <div className="p-6 pt-0">
+                    <Button asChild variant="link" className="p-0">
+                      <Link href={dept.link}>
+                        Learn More <ArrowRight className="ml-2 h-4 w-4" />
+                      </Link>
+                    </Button>
+                  </div>
+                </Card>
+              </ElectricBorder>
             </motion.div>
           ))}
         </div>
