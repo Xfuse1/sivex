@@ -4,6 +4,7 @@ import { motion } from 'framer-motion';
 import { ChevronDown } from 'lucide-react';
 import FloatingShape from '@/components/shared/floating-shape';
 import Ballpit from '../Ballpit';
+import BlurText from '../shared/BlurText';
 
 export default function Hero() {
   return (
@@ -28,16 +29,17 @@ export default function Hero() {
           <FloatingShape />
         </motion.div>
         
-        <motion.h1
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.2, ease: 'easeOut' }}
+        <div
           className="relative z-10 font-headline text-4xl font-bold leading-tight tracking-tighter md:text-6xl lg:text-7xl"
         >
-          We Build Digital Experiences
-          <br />
-          That Grow Your Business.
-        </motion.h1>
+          <BlurText
+            text="We Build Digital Experiences That Grow Your Business."
+            delay={100}
+            animateBy="words"
+            direction="top"
+            className="text-inherit"
+          />
+        </div>
         
         <motion.p
           initial={{ opacity: 0, y: 20 }}
