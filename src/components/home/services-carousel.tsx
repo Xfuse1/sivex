@@ -1,73 +1,52 @@
 "use client";
 
-import React, { useEffect, useState } from 'react';
-import { services as serviceData } from '@/lib/data';
-import { AnimatedSection } from '../shared/animated-section';
-import './services-carousel.css';
-import { cn } from '@/lib/utils';
+import React from 'react';
+import useEmblaCarousel from 'embla-carousel-react';
+import Autoplay from 'embla-carousel-autoplay';
+import { motion } from 'framer-motion';
 import { useTranslations } from 'next-intl';
 
+import { services as serviceData } from '@/lib/data';
+import { AnimatedSection } from '../shared/animated-section';
+import { cn } from '@/lib/utils';
+import { Card } from '@/components/ui/card';
+
 const ServicesCarousel = () => {
-  const [isMobile, setIsMobile] = useState(false);
   const t = useTranslations('services');
+  const [emblaRef] = useEmblaCarousel({ loop: true, align: 'start' }, [Autoplay({ delay: 5000 })]);
 
   const services = [
-    { icon: serviceData[0].icon, title: t('social'), description: t('socialDesc'), color: 'primary' },
-    { icon: serviceData[1].icon, title: t('ads'), description: t('adsDesc'), color: 'accent' },
-    { icon: serviceData[2].icon, title: t('content'), description: t('contentDesc'), color: 'secondary' },
-    { icon: serviceData[3].icon, title: t('webDev'), description: t('webDevDesc'), color: 'primary' },
-    { icon: serviceData[4].icon, title: t('webApps'), description: t('webAppsDesc'), color: 'accent' },
-    { icon: serviceData[5].icon, title: t('automation'), description: t('automationDesc'), color: 'secondary' },
-    { icon: serviceData[6].icon, title: t('cv'), description: t('cvDesc'), color: 'primary' },
-    { icon: serviceData[7].icon, title: t('linkedin'), description: t('linkedinDesc'), color: 'accent' },
-    { icon: serviceData[8].icon, title: t('aiBuilder'), description: t('aiBuilderDesc'), color: 'secondary' },
+    { icon: serviceData[0].icon, title: t('social'), description: t('socialDesc'), color: 'hsl(var(--primary-hsl))' },
+    { icon: serviceData[1].icon, title: t('ads'), description: t('adsDesc'), color: 'hsl(var(--accent-hsl))' },
+    { icon: serviceData[2].icon, title: t('content'), description: t('contentDesc'), color: 'hsl(var(--chart-3-hsl))' },
+    { icon: serviceData[3].icon, title: t('webDev'), description: t('webDevDesc'), color: 'hsl(var(--primary-hsl))' },
+    { icon: serviceData[4].icon, title: t('webApps'), description: t('webAppsDesc'), color: 'hsl(var(--accent-hsl))' },
+    { icon: serviceData[5].icon, title: t('automation'), description: t('automationDesc'), color: 'hsl(var(--chart-3-hsl))' },
+    { icon: serviceData[6].icon, title: t('cv'), description: t('cvDesc'), color: 'hsl(var(--primary-hsl))' },
+    { icon: serviceData[7].icon, title: t('linkedin'), description: t('linkedinDesc'), color: 'hsl(var(--accent-hsl))' },
+    { icon: serviceData[8].icon, title: t('aiBuilder'), description: t('aiBuilderDesc'), color: 'hsl(var(--chart-3-hsl))' },
   ];
 
-  useEffect(() => {
-    const checkMobile = () => {
-      setIsMobile(window.innerWidth < 768);
-    };
-
-    checkMobile();
-    window.addEventListener('resize', checkMobile);
-
-    const classToggle = () => {
-      if (window.innerWidth >= 768) {
-        const el = document.querySelector('.icon-cards__content');
-        if (el) {
-          el.classList.toggle('step-animation');
-        }
-      }
-    };
-
-    const toggle = document.querySelector('#toggle-animation');
-    if (toggle) {
-      toggle.addEventListener('click', classToggle);
-    }
-    
-    if (window.innerWidth >= 768) {
-        const contentEl = document.querySelector('.icon-cards__content');
-        if (contentEl) {
-            contentEl.classList.add('step-animation');
-        }
-    }
-
-    return () => {
-      window.removeEventListener('resize', checkMobile);
-      if (toggle) {
-        toggle.removeEventListener('click', classToggle);
-      }
-    };
-  }, []);
-
-  const duplicatedServices = [...services, ...services, ...services];
-  
-  const cardsToShow = 9;
-  const angle = 360 / cardsToShow;
+  const cardVariants = {
+    offscreen: {
+      opacity: 0,
+      y: 50,
+    },
+    onscreen: (i: number) => ({
+      opacity: 1,
+      y: 0,
+      transition: {
+        type: "spring",
+        bounce: 0.3,
+        duration: 0.8,
+        delay: i * 0.1,
+      },
+    }),
+  };
 
   return (
     <AnimatedSection>
-      <div className="container text-center">
+      <div className="container max-w-6xl text-center">
         <div className="mb-12">
           <h2 className="font-headline text-3xl font-bold md:text-4xl">
             {t('title')}
@@ -77,36 +56,51 @@ const ServicesCarousel = () => {
           </p>
         </div>
 
-        <div className="flex items-center justify-center">
-            <figure className="icon-cards">
-            <div className="icon-cards__content">
-                {(isMobile ? services : duplicatedServices.slice(0, cardsToShow)).map((service, index) => (
-                <div 
-                    key={index} 
-                    className="icon-cards__item"
-                    style={!isMobile ? { 
-                        transform: `rotateY(${index * angle}deg) translateZ(35vw)`
-                    } : {}}
+        <div className="overflow-hidden" ref={emblaRef}>
+          <div className="flex">
+            {services.map((service, index) => (
+              <motion.div
+                key={index}
+                className="min-w-0 flex-shrink-0 flex-grow-0 basis-full px-2 md:basis-1/2 lg:basis-1/3"
+                custom={index}
+                initial="offscreen"
+                whileInView="onscreen"
+                viewport={{ once: true, amount: 0.3 }}
+                variants={cardVariants}
+              >
+                <Card 
+                  className="group h-full transform-gpu p-8 text-left transition-all duration-300 ease-out hover:-translate-y-2 hover:scale-[1.02]"
+                  style={{ 
+                    // @ts-ignore
+                    '--glow-color': service.color.replace('hsl(','hsla(').replace(')',' / 0.4)')
+                  }}
+                  onMouseMove={(e) => {
+                    const card = e.currentTarget;
+                    const rect = card.getBoundingClientRect();
+                    card.style.setProperty('--glow-color', service.color.replace('hsl(','hsla(').replace(')',' / 0.4)'));
+                  }}
                 >
-                    <div className="service-card-inner">
-                        <div className={cn("service-icon", `service-icon--${service.color}`)}>
-                            <service.icon className="h-10 w-10" />
-                        </div>
-                        <h3 className="text-xl font-bold">{service.title}</h3>
-                        <p className="mt-2 text-sm text-muted-foreground">
-                            {service.description}
-                        </p>
-                    </div>
-                </div>
-                ))}
-            </div>
-            </figure>
-        </div>
-
-        <div className="checkbox" style={{ display: 'none' }}>
-          <input className="d-none" id="toggle-animation" type="checkbox" defaultChecked />
-          <label className="checkbox__checkbox" htmlFor="toggle-animation"></label>
-          <label className="checkbox__label" htmlFor="toggle-animation">Toggle animation</label>
+                  <div 
+                    className="mb-6 flex h-14 w-14 items-center justify-center rounded-lg"
+                    style={{ backgroundColor: service.color.replace('hsl(','hsla(').replace(')',' / 0.1)') }}
+                  >
+                    <service.icon className="h-8 w-8" style={{ color: service.color }}/>
+                  </div>
+                  <h3 className="mb-3 font-headline text-xl font-bold text-foreground">
+                    {service.title}
+                  </h3>
+                  <p className="text-sm text-muted-foreground">
+                    {service.description}
+                  </p>
+                  <style jsx>{`
+                    .group:hover {
+                      box-shadow: 0 0 30px var(--glow-color);
+                    }
+                  `}</style>
+                </Card>
+              </motion.div>
+            ))}
+          </div>
         </div>
       </div>
     </AnimatedSection>
