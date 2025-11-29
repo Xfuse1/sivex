@@ -1,16 +1,25 @@
 import Link from 'next/link';
 import { Code, Bot, Mail, MessageSquare } from 'lucide-react';
-import { navLinks } from '@/lib/data';
+import Image from 'next/image';
 
 export default function Footer() {
   const whatsappUrl = "https://wa.me/201508557715?text=Hello%2C%20I'd%20like%20to%20chat%20about%20your%20services.";
+  
+  const navLinks = [
+    { href: '/', name: 'Home' },
+    { href: '/about', name: 'About' },
+    { href: '/services', name: 'Services' },
+    { href: '/contact', name: 'Contact' },
+  ];
+
   return (
     <footer className="border-t border-border/40 bg-background/95">
       <div className="container mx-auto max-w-6xl py-12 text-center">
         <div className="grid grid-cols-1 gap-8 text-center md:grid-cols-3">
           <div className="flex flex-col items-center gap-4 md:items-start">
             <Link href="/" className="flex items-center gap-2 font-headline text-lg font-bold">
-              <Code className="h-6 w-6 text-primary icon-animate" />
+              {/* TODO: Replace with your logo */}
+              <Image src="https://picsum.photos/seed/logo/40/40" alt="XFUSE Logo" width={32} height={32} className="rounded-md" />
               <span>XFUSE</span>
             </Link>
             <p className="max-w-xs text-sm text-muted-foreground">
