@@ -115,13 +115,13 @@ export default function About() {
                 variants={cardVariants}
               >
                 <motion.div
-                  className="group relative h-full rounded-2xl bg-card p-6 shadow-md transition-all duration-300"
+                  className="group relative h-full rounded-2xl bg-card p-6 text-left shadow-md transition-all duration-300"
                    whileHover={{ 
                     translateY: -4,
                     boxShadow: `0 10px 20px -5px ${card.color.replace('hsl','hsla').replace(')',' / 0.2)')}`
                   }}
                 >
-                  <div className="flex items-start gap-4 text-left">
+                  <div className="flex items-start gap-4">
                     <div 
                       className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-lg"
                       style={{ backgroundColor: card.color.replace('hsl','hsla').replace(')',' / 0.1)') }}
