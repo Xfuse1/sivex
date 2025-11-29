@@ -33,9 +33,9 @@ export default function DepartmentCards() {
               <ElectricBorder
                 className="h-full"
                 color={borderColors[index % borderColors.length]}
-                speed={0.5}
+                speed={1}
                 chaos={0.3}
-                thickness={1}
+                thickness={1.5}
                 style={{ borderRadius: 'var(--radius)' }}
               >
                 <Card className="flex h-full transform-gpu flex-col transition-all duration-300">
