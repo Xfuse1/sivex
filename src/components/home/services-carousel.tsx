@@ -54,11 +54,11 @@ const ServiceCarousel = ({ services, color, id }: { services: any[], color: stri
   return (
     <div className="relative">
       <div className="overflow-hidden" ref={emblaRef}>
-        <div className="flex">
+        <div className="flex -ml-4">
           {services.map((service, index) => (
             <motion.div
               key={`${id}-${index}`}
-              className="min-w-0 flex-shrink-0 flex-grow-0 basis-full px-2 md:basis-1/2 lg:basis-1/3"
+              className="min-w-0 flex-shrink-0 flex-grow-0 basis-[80%] pl-4 md:basis-1/2 lg:basis-1/3"
               custom={index}
               initial="offscreen"
               whileInView="onscreen"
@@ -97,7 +97,7 @@ const ServiceCarousel = ({ services, color, id }: { services: any[], color: stri
        <Button
           variant="outline"
           size="icon"
-          className="absolute -left-4 top-1/2 -translate-y-1/2 h-10 w-10 rounded-full hidden md:flex"
+          className="absolute -left-2 top-1/2 -translate-y-1/2 h-10 w-10 rounded-full md:-left-4 flex"
           onClick={scrollPrev}
           disabled={!canScrollPrev}
         >
@@ -107,7 +107,7 @@ const ServiceCarousel = ({ services, color, id }: { services: any[], color: stri
         <Button
           variant="outline"
           size="icon"
-          className="absolute -right-4 top-1/2 -translate-y-1/2 h-10 w-10 rounded-full hidden md:flex"
+          className="absolute -right-2 top-1/2 -translate-y-1/2 h-10 w-10 rounded-full md:-right-4 flex"
           onClick={scrollNext}
           disabled={!canScrollNext}
         >
