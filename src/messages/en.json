@@ -70,24 +70,97 @@
   "services": {
     "title": "Our Services",
     "subtitle": "A complete suite of marketing, web, and career services tailored to your business.",
-    "social": "Social Media Management",
-    "socialDesc": "Full management of your accounts to increase engagement and reach.",
-    "ads": "Paid Advertising",
-    "adsDesc": "Targeted ad campaigns to achieve the best return on investment.",
-    "content": "Content Creation",
-    "contentDesc": "Creative and engaging content that reflects your brand identity.",
-    "webDev": "Website Design & Development",
-    "webDevDesc": "Modern, responsive websites that enhance your digital presence.",
-    "webApps": "Web Apps & Dashboards",
-    "webAppsDesc": "Custom solutions to manage your business efficiently and easily.",
-    "automation": "Marketing & Technical Automation",
-    "automationDesc": "Automate repetitive tasks to increase productivity and focus on growth.",
-    "cv": "CV Writing",
-    "cvDesc": "Professional crafting of your CV to highlight your skills and experience.",
-    "linkedin": "LinkedIn Profile Optimization",
-    "linkedinDesc": "Optimize your personal profile to attract the best professional opportunities.",
-    "aiBuilder": "AI CV Builder",
-    "aiBuilderDesc": "Create a standout CV in minutes using artificial intelligence."
+    "studioTitle": "XFuse Studio (Web Development)",
+    "marketingTitle": "XFuse Marketing (Digital)",
+    "cveeezTitle": "CVEEEZ (Career & HR)",
+    "webDev": {
+      "title": "Website Design & Development",
+      "description": "Professional, responsive websites designed to impress."
+    },
+    "landingPages": {
+      "title": "Landing Pages",
+      "description": "Custom landing pages optimized for campaigns and conversions."
+    },
+    "webApps": {
+      "title": "Web Apps & Dashboards",
+      "description": "Custom dashboards and web apps to manage your business with ease."
+    },
+    "ecom": {
+      "title": "E-commerce Stores",
+      "description": "Integrated e-commerce solutions with payment, shipping, and inventory."
+    },
+    "automation": {
+      "title": "Business & Tech Automation",
+      "description": "Automate workflows and repetitive tasks to boost efficiency."
+    },
+    "integrations": {
+      "title": "System Integrations & APIs",
+      "description": "Connect your systems and tools (CRM, WhatsApp, payment gateways...)."
+    },
+    "smm": {
+      "title": "Social Media Management",
+      "description": "Complete management of your social media accounts."
+    },
+    "contentCreation": {
+      "title": "Content Creation",
+      "description": "Copywriting and design for posts, scripts, and videos."
+    },
+    "paidAds": {
+      "title": "Paid Ads Management",
+      "description": "Managing paid ads on Facebook, Instagram, Google, and LinkedIn."
+    },
+    "mktgStrategy": {
+      "title": "Marketing Strategy & Consulting",
+      "description": "Developing marketing strategies and campaign plans."
+    },
+    "marketResearch": {
+      "title": "Market Research & Competitor Analysis",
+      "description": "In-depth market research and competitor analysis."
+    },
+    "ugc": {
+      "title": "UGC & Creative Production",
+      "description": "Producing visual content, UGC, and short-form videos."
+    },
+    "branding": {
+      "title": "Branding & Visual Identity",
+      "description": "Designing visual identities, logos, and promotional materials."
+    },
+    "whatsappCampaigns": {
+      "title": "WhatsApp & Messaging Campaigns",
+      "description": "Marketing campaigns via WhatsApp and direct messaging."
+    },
+    "mktgAutomation": {
+      "title": "Marketing Automation & CRM Flows",
+      "description": "Automating customer journeys and integrating with CRM."
+    },
+    "community": {
+      "title": "Community & Page Moderation",
+      "description": "Managing communities and responding to messages and comments."
+    },
+    "cvWriting": {
+      "title": "CV Writing & Design",
+      "description": "Professional and ATS-Friendly CV writing and design."
+    },
+    "coverLetter": {
+      "title": "Cover Letter Writing",
+      "description": "Writing customized cover letters for each job application."
+    },
+    "linkedin": {
+      "title": "LinkedIn Profile Optimization",
+      "description": "Optimizing your LinkedIn profile to build a personal brand."
+    },
+    "careerConsult": {
+      "title": "Career Consultation",
+      "description": "Career path planning and consultation sessions."
+    },
+    "interviewCoach": {
+      "title": "Interview Coaching",
+      "description": "Training for HR and technical interview questions."
+    },
+    "portfolio": {
+      "title": "Portfolio & Personal Branding",
+      "description": "Building a strong online portfolio and professional identity."
+    }
   },
   "contact": {
     "title": "Let's Build Together",

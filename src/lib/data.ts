@@ -1,4 +1,4 @@
-import { Megaphone, Paintbrush, PenTool, BarChart, Bot, Mail, Globe, Server, Settings, FileText, Linkedin, Sparkles, CheckCircle } from 'lucide-react';
+import { Code, Megaphone, PenTool, BarChart, Bot, Mail, Globe, Server, Settings, FileText, Linkedin, Sparkles, CheckCircle, Handshake, Target, Palette, Search, MessageSquare, Briefcase, Mic, PencilRuler, Zap, Users } from 'lucide-react';
 
 export const navLinks = [
   { name: 'Home', href: '/' },
@@ -25,62 +25,43 @@ export const departments = [
   },
 ];
 
-export const services = [
-  {
-    icon: Megaphone,
-    title: 'Social Media Management',
-    description: 'Full management of your accounts to increase engagement and reach.',
-    color: 'primary',
-  },
-  {
-    icon: BarChart,
-    title: 'Paid Advertising',
-    description: 'Targeted ad campaigns to achieve the best return on investment.',
-    color: 'accent',
-  },
-  {
-    icon: PenTool,
-    title: 'Content Creation',
-    description: 'Creative and engaging content that reflects your brand identity.',
-    color: 'secondary',
-  },
-  {
-    icon: Globe,
-    title: 'Website Design & Development',
-    description: 'Modern, responsive websites that enhance your digital presence.',
-    color: 'primary',
-  },
-  {
-    icon: Server,
-    title: 'Web Apps & Dashboards',
-    description: 'Custom solutions to manage your business efficiently and easily.',
-    color: 'accent',
-  },
-  {
-    icon: Settings,
-    title: 'Marketing & Technical Automation',
-    description: 'Automate repetitive tasks to increase productivity and focus on growth.',
-    color: 'secondary',
-  },
-  {
-    icon: FileText,
-    title: 'CV Writing',
-    description: 'Professional crafting of your CV to highlight your skills and experience.',
-    color: 'primary',
-  },
-  {
-    icon: Linkedin,
-    title: 'LinkedIn Profile Optimization',
-    description: 'Optimize your personal profile to attract the best professional opportunities.',
-    color: 'accent',
-  },
-  {
-    icon: Sparkles,
-    title: 'AI CV Builder',
-    description: 'Create a standout CV in minutes using artificial intelligence.',
-    color: 'secondary',
-  },
+
+const studioServices = [
+    { icon: Globe, titleKey: 'webDev.title', descriptionKey: 'webDev.description' },
+    { icon: Target, titleKey: 'landingPages.title', descriptionKey: 'landingPages.description' },
+    { icon: Server, titleKey: 'webApps.title', descriptionKey: 'webApps.description' },
+    { icon: Code, titleKey: 'ecom.title', descriptionKey: 'ecom.description' },
+    { icon: Zap, titleKey: 'automation.title', descriptionKey: 'automation.description' },
+    { icon: Handshake, titleKey: 'integrations.title', descriptionKey: 'integrations.description' },
 ];
+
+const marketingServices = [
+    { icon: Users, titleKey: 'smm.title', descriptionKey: 'smm.description' },
+    { icon: PenTool, titleKey: 'contentCreation.title', descriptionKey: 'contentCreation.description' },
+    { icon: BarChart, titleKey: 'paidAds.title', descriptionKey: 'paidAds.description' },
+    { icon: Target, titleKey: 'mktgStrategy.title', descriptionKey: 'mktgStrategy.description' },
+    { icon: Search, titleKey: 'marketResearch.title', descriptionKey: 'marketResearch.description' },
+    { icon: Palette, titleKey: 'ugc.title', descriptionKey: 'ugc.description' },
+    { icon: PencilRuler, titleKey: 'branding.title', descriptionKey: 'branding.description' },
+    { icon: MessageSquare, titleKey: 'whatsappCampaigns.title', descriptionKey: 'whatsappCampaigns.description' },
+    { icon: Zap, titleKey: 'mktgAutomation.title', descriptionKey: 'mktgAutomation.description' },
+    { icon: Bot, titleKey: 'community.title', descriptionKey: 'community.description' },
+];
+
+const cveeezServices = [
+    { icon: FileText, titleKey: 'cvWriting.title', descriptionKey: 'cvWriting.description' },
+    { icon: Mail, titleKey: 'coverLetter.title', descriptionKey: 'coverLetter.description' },
+    { icon: Linkedin, titleKey: 'linkedin.title', descriptionKey: 'linkedin.description' },
+    { icon: Briefcase, titleKey: 'careerConsult.title', descriptionKey: 'careerConsult.description' },
+    { icon: Mic, titleKey: 'interviewCoach.title', descriptionKey: 'interviewCoach.description' },
+    { icon: Sparkles, titleKey: 'portfolio.title', descriptionKey: 'portfolio.description' },
+];
+
+export const allServices = {
+    studio: studioServices,
+    marketing: marketingServices,
+    cveeez: cveeezServices
+};
 
 
 export const whyChooseUsReasons = [
