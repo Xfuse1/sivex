@@ -57,7 +57,7 @@ export default function Footer() {
                  <a href="https://www.facebook.com/XFuse1" target="_blank" rel="noopener noreferrer" className="text-muted-foreground transition-colors hover:text-primary">
                    <Facebook className="h-5 w-5 icon-animate" />
                  </a>
-                 <a href="#" className="text-muted-foreground transition-colors hover:text-primary">
+                 <a href="https://x.com/_Xfuse" target="_blank" rel="noopener noreferrer" className="text-muted-foreground transition-colors hover:text-primary">
                    <Twitter className="h-5 w-5 icon-animate" />
                  </a>
                  <a href="#" className="text-muted-foreground transition-colors hover:text-primary">
