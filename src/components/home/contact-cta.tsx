@@ -48,10 +48,10 @@ export default function ContactCta() {
                       </div>
                     </a>
                   </Button>
-                  <Button asChild variant="outline" className="w-full justify-start text-left">
+                  <Button asChild variant="outline" className="w-full justify-start text-left h-auto p-4">
                     <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
-                      <MessageSquare className="mr-3 h-5 w-5 text-primary" />
-                      <div>
+                      <MessageSquare className="mr-4 h-5 w-5 text-primary" />
+                      <div className="space-y-1">
                           <p className="font-semibold">{t('whatsapp')}</p>
                           <p className="text-sm text-muted-foreground">{t('whatsappDesc')}</p>
                       </div>
