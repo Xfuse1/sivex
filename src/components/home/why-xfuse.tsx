@@ -65,7 +65,7 @@ export default function WhyXfuse() {
   const t = useTranslations('whyChooseUs');
 
   return (
-    <AnimatedSection id="why-xfuse">
+    <AnimatedSection id="why-sivex">
       <div className="container mx-auto max-w-6xl text-center">
         <h2 className="mb-4 font-headline text-3xl font-bold md:text-4xl">
           {t('title')}
