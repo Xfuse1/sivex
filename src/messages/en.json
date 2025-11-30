@@ -171,5 +171,27 @@
     "messageLabel": "Message",
     "messagePlaceholder": "How can we help you?",
     "sendButton": "Send via WhatsApp"
+  },
+  "portfolio": {
+    "title": "Our Recent Work",
+    "subtitle": "Here are a few examples of projects we're proud of. Each one is a testament to our commitment to quality, creativity, and results.",
+    "project1": {
+      "title": "E-commerce Platform for a Fashion Brand"
+    },
+    "project2": {
+      "title": "SaaS Dashboard for Data Analytics"
+    },
+    "project3": {
+      "title": "Social Media Campaign for a Startup"
+    },
+    "project4": {
+      "title": "Brand Launch Strategy for a Fintech App"
+    },
+    "project5": {
+      "title": "AI-Powered CV Builder & Job Portal"
+    },
+    "project6": {
+      "title": "Career Coaching Platform for Tech Professionals"
+    }
   }
 }

@@ -2,8 +2,8 @@ import { Code, Megaphone, PenTool, BarChart, Bot, Mail, Globe, Server, Settings,
 
 export const navLinks = [
   { name: 'Home', href: '/' },
-  { name: 'About Us', href: '/about' },
-  { name: 'Services', href: '/services' },
+  { name: 'About Us', href: '/#about' },
+  { name: 'Services', href: '/#services' },
   { name: 'Contact', href: '/contact' },
 ];
 
@@ -123,4 +123,43 @@ export const marketingTeam = [
 export const testimonials = [
     { quote: "Sivex Marketing transformed our online presence. Their strategic approach to content is second to none.", author: "CEO of Innovate Inc." },
     { quote: "The customer journey map they developed gave us incredible insights. Highly recommended.", author: "Marketing Director at TechCorp" },
+];
+
+export const portfolioProjects = [
+  {
+    titleKey: "portfolio.project1.title",
+    department: "Studio",
+    departmentKey: "departments.studioTitle",
+    imageId: "portfolio1"
+  },
+  {
+    titleKey: "portfolio.project2.title",
+    department: "Studio",
+    departmentKey: "departments.studioTitle",
+    imageId: "portfolio2"
+  },
+  {
+    titleKey: "portfolio.project3.title",
+    department: "Marketing",
+    departmentKey: "departments.marketingTitle",
+    imageId: "portfolio3"
+  },
+  {
+    titleKey: "portfolio.project4.title",
+    department: "Marketing",
+    departmentKey: "departments.marketingTitle",
+    imageId: "portfolio4"
+  },
+  {
+    titleKey: "portfolio.project5.title",
+    department: "CVEEEZ",
+    departmentKey: "departments.cveeezTitle",
+    imageId: "portfolio5"
+  },
+  {
+    titleKey: "portfolio.project6.title",
+    department: "CVEEEZ",
+    departmentKey: "departments.cveeezTitle",
+    imageId: "portfolio6"
+  }
 ];
