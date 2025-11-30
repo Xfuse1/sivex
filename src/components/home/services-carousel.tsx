@@ -156,7 +156,7 @@ export default function ServicesTabs() {
                 </div>
 
                 <Tabs defaultValue="studio" className="w-full">
-                    <TabsList className="mb-12 flex h-auto flex-col md:flex-row">
+                    <TabsList className="mb-12 flex h-auto flex-col text-foreground/80 md:flex-row">
                         {serviceCategories.map(cat => (
                            <TabsTrigger key={cat.id} value={cat.id} className="w-full md:w-auto">{t(cat.titleKey)}</TabsTrigger>
                         ))}
