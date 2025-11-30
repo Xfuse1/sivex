@@ -86,12 +86,12 @@ export default function WhyXfuse() {
               variants={cardVariants}
             >
               <motion.div
-                className={`group relative flex h-full w-full transform-gpu flex-col items-center rounded-2xl bg-card p-8 text-center transition-shadow duration-300 ease-out border-2 border-transparent`}
+                className={`group relative flex h-full w-full transform-gpu flex-col items-center rounded-2xl bg-card p-8 text-center transition-shadow duration-300 ease-out border-2`}
+                style={{ borderColor: feature.color }}
                 whileHover={{ 
                   scale: 1.03, 
                   translateY: -8, 
                   boxShadow: `0 0 30px ${feature.color.replace('hsl','hsla').replace(')',' / 0.5)')}`,
-                  borderColor: feature.color,
                 }}
                 transition={{ type: "spring", stiffness: 300, damping: 20 }}
               >
