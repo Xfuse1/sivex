@@ -2,28 +2,30 @@
 
 import Image from 'next/image';
 import { motion } from 'framer-motion';
+import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export default function FloatingShape() {
+    const aboutImage = PlaceHolderImages.find(p => p.id === 'about-main');
+
   return (
     <motion.div
-      className="w-[200px] h-[200px] md:w-[300px] md:h-[300px]"
+      className="relative aspect-video w-full max-w-md overflow-hidden rounded-2xl"
       animate={{
         y: ["-10px", "10px", "-10px"],
-        rotate: [0, 5, 0],
       }}
       transition={{
-        duration: 10,
+        duration: 8,
         repeat: Infinity,
         ease: "easeInOut",
       }}
     >
-      <Image 
-        src="https://i.postimg.cc/QxL8zd7D/sivix.png" 
-        alt="Sivex Logo" 
-        width={300} 
-        height={300}
-        className="object-contain"
-      />
+      {aboutImage && <Image 
+        src={aboutImage.imageUrl} 
+        alt={aboutImage.description}
+        fill
+        className="object-cover"
+        data-ai-hint={aboutImage.imageHint}
+      />}
     </motion.div>
   );
 }

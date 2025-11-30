@@ -8,7 +8,6 @@ import { useTranslations } from 'next-intl';
 import { AnimatedSection } from '@/components/shared/animated-section';
 import { Badge } from '@/components/ui/badge';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import FloatingShape from '../shared/floating-shape';
 
 const cardVariants = {
   offscreen: {
@@ -68,13 +67,21 @@ export default function About() {
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2">
           {/* Left Column - Image */}
           <motion.div 
-            className="relative mx-auto flex h-full min-h-[300px] w-full max-w-md items-center justify-center"
+            className="relative mx-auto aspect-[4/3] w-full max-w-md overflow-hidden rounded-2xl shadow-lg"
             initial={{ opacity: 0, x: -50 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, amount: 0.3 }}
-            transition={{ duration: 0.6, ease: 'easeOut' }}
+            transition={{ duration: 0.8, ease: 'easeOut' }}
           >
-            <FloatingShape />
+            {aboutImage && (
+              <Image
+                src={aboutImage.imageUrl}
+                alt={aboutImage.description}
+                fill
+                className="object-cover"
+                data-ai-hint={aboutImage.imageHint}
+              />
+            )}
           </motion.div>
 
           {/* Right Column - Info Cards */}
