@@ -67,7 +67,7 @@ export default function About() {
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2">
           {/* Left Column - Image */}
           <motion.div 
-            className="relative mx-auto aspect-[4/3] w-full max-w-md overflow-hidden rounded-2xl shadow-lg"
+            className="relative mx-auto aspect-[4/3] w-full max-w-lg overflow-hidden rounded-2xl shadow-lg"
             initial={{ opacity: 0, x: -50 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, amount: 0.3 }}
