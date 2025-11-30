@@ -18,7 +18,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 gap-8 text-center md:grid-cols-3 md:text-left">
           <div className="flex flex-col items-center gap-4 md:items-start">
             <Link href="/" className="flex items-center gap-2 font-headline text-lg font-bold">
-              <Image src="https://i.postimg.cc/QxL8zd7D/sivix.png" alt="Sivex Logo" width={32} height={32} className="rounded-md" />
+              <Image src="https://i.postimg.cc/QxL8zd7D/sivix.png" alt="Sivex Logo" width={40} height={40} className="rounded-md" />
               <span>Sivex</span>
             </Link>
             <p className="max-w-xs text-sm text-muted-foreground">
