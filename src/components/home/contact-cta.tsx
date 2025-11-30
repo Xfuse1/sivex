@@ -40,11 +40,11 @@ export default function ContactCta() {
                 </CardHeader>
                 <CardContent className="space-y-4">
                   <Button asChild variant="outline" className="w-full justify-start text-left">
-                    <a href="mailto:hello@xfuse.com">
+                    <a href="mailto:Info@xfuse.online">
                       <Mail className="mr-3 h-5 w-5 text-primary" />
                       <div>
                           <p className="font-semibold">{t('email')}</p>
-                          <p className="text-sm text-muted-foreground">hello@xfuse.com</p>
+                          <p className="text-sm text-muted-foreground">Info@xfuse.online</p>
                       </div>
                     </a>
                   </Button>

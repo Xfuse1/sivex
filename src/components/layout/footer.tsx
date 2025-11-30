@@ -41,7 +41,7 @@ export default function Footer() {
             </div>
              <div className="flex flex-col items-center gap-3 md:items-start">
               <h4 className="font-semibold">Contact</h4>
-              <a href="mailto:hello@xfuse.com" className="flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-primary">
+              <a href="mailto:Info@xfuse.online" className="flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-primary">
                 <Mail className="h-4 w-4 icon-animate" />
                 <span>Email</span>
               </a>
