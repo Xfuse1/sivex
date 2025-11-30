@@ -39,7 +39,7 @@ export default function LocaleLayout({
                 wallBounce={0.9}
                 followCursor={true}
               />
-              <div className="absolute inset-0 bg-background/70" />
+              <div className="absolute inset-0 bg-background/50" />
             </div>
             <Header />
             <main className="min-h-screen relative z-10">{children}</main>
