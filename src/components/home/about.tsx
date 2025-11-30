@@ -2,12 +2,13 @@
 
 import Image from 'next/image';
 import { motion } from 'framer-motion';
-import { Target, Eye, Users, Award } from 'lucide-react';
+import { Target, Eye, Users } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 
 import { AnimatedSection } from '@/components/shared/animated-section';
 import { Badge } from '@/components/ui/badge';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
+import FloatingShape from '../shared/floating-shape';
 
 const cardVariants = {
   offscreen: {
@@ -67,40 +68,13 @@ export default function About() {
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2">
           {/* Left Column - Image */}
           <motion.div 
-            className="relative mx-auto max-w-md"
+            className="relative mx-auto flex h-full min-h-[300px] w-full max-w-md items-center justify-center"
             initial={{ opacity: 0, x: -50 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.6, ease: 'easeOut' }}
           >
-            <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl bg-card shadow-lg">
-              {aboutImage && (
-                <Image
-                  src={aboutImage.imageUrl}
-                  alt={aboutImage.description}
-                  fill
-                  className="object-cover transition-transform duration-500 group-hover:scale-105"
-                  data-ai-hint={aboutImage.imageHint}
-                />
-              )}
-            </div>
-            <motion.div
-              initial={{ scale: 0.8, opacity: 0 }}
-              whileInView={{ scale: 1, opacity: 1 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.5, delay: 0.4, ease: [0.22, 1, 0.36, 1]}}
-              className="absolute -bottom-6 -right-6"
-            >
-              <div
-                className="flex items-center gap-2 rounded-full border border-primary/20 bg-background/80 px-4 py-2 text-sm font-semibold text-foreground shadow-xl backdrop-blur-sm"
-                style={{
-                  boxShadow: '0 0 20px hsla(var(--primary-hsl), 0.3)',
-                }}
-              >
-                <Award className="h-5 w-5 text-primary icon-animate" />
-                <span>+5 Years Experience</span>
-              </div>
-            </motion.div>
+            <FloatingShape />
           </motion.div>
 
           {/* Right Column - Info Cards */}
