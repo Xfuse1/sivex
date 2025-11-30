@@ -181,7 +181,7 @@
     "formDescription": "We'll get back to you as soon as possible.",
     "directTitle": "Direct Contact",
     "directDescription": "For immediate inquiries.",
-    "email": "Email",
+    "email": "Info@xfuse.online",
     "whatsapp": "WhatsApp",
     "whatsappDesc": "Chat with our team",
     "nameLabel": "Name",
@@ -191,5 +191,17 @@
     "messageLabel": "Message",
     "messagePlaceholder": "How can we help you?",
     "sendButton": "Send via WhatsApp"
+  },
+  "footer": {
+    "tagline": "We build digital experiences that grow your business.",
+    "navigateTitle": "Navigate",
+    "homeLink": "Home",
+    "aboutLink": "About",
+    "servicesLink": "Services",
+    "contactLink": "Contact",
+    "contactTitle": "Contact",
+    "emailLink": "Email",
+    "whatsappLink": "WhatsApp",
+    "copyright": "© {year} Sivex. All rights reserved."
   }
 }

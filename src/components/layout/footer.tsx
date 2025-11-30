@@ -1,15 +1,19 @@
+"use client";
+
 import Link from 'next/link';
 import { Mail, MessageSquare, Facebook, Twitter, Linkedin } from 'lucide-react';
 import Image from 'next/image';
+import { useTranslations } from 'next-intl';
 
 export default function Footer() {
+  const t = useTranslations('footer');
   const whatsappUrl = "https://wa.me/201508557715?text=Hello%2C%20I'd%20like%20to%20chat%20about%20your%20services.";
   
   const navLinks = [
-    { href: '/', name: 'Home' },
-    { href: '/about', name: 'About' },
-    { href: '/services', name: 'Services' },
-    { href: '/contact', name: 'Contact' },
+    { href: '/', name: t('homeLink') },
+    { href: '/#about', name: t('aboutLink') },
+    { href: '/#services', name: t('servicesLink') },
+    { href: '/#contact', name: t('contactLink') },
   ];
 
   return (
@@ -22,13 +26,13 @@ export default function Footer() {
               <span>Sivex</span>
             </Link>
             <p className="max-w-xs text-sm text-muted-foreground">
-              We build digital experiences that grow your business.
+              {t('tagline')}
             </p>
           </div>
 
           <div className="grid grid-cols-1 gap-8 sm:grid-cols-3 md:col-span-2">
             <div className="flex flex-col items-center gap-3 md:items-start">
-              <h4 className="font-semibold">Navigate</h4>
+              <h4 className="font-semibold">{t('navigateTitle')}</h4>
               {navLinks.map((link) => (
                 <Link
                   key={link.href}
@@ -40,14 +44,14 @@ export default function Footer() {
               ))}
             </div>
              <div className="flex flex-col items-center gap-3 md:items-start">
-              <h4 className="font-semibold">Contact</h4>
+              <h4 className="font-semibold">{t('contactTitle')}</h4>
               <a href="mailto:Info@xfuse.online" className="flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-primary">
                 <Mail className="h-4 w-4 icon-animate" />
-                <span>Email</span>
+                <span>{t('emailLink')}</span>
               </a>
               <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-primary">
                  <MessageSquare className="h-4 w-4 icon-animate" />
-                 <span>WhatsApp</span>
+                 <span>{t('whatsappLink')}</span>
               </a>
                <div className="flex items-center gap-4">
                  <a href="#" className="text-muted-foreground transition-colors hover:text-primary">
@@ -64,7 +68,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="mt-8 border-t border-border/40 pt-8 text-center text-sm text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} Sivex. All rights reserved.</p>
+          <p>{t('copyright', { year: new Date().getFullYear() })}</p>
         </div>
       </div>
     </footer>

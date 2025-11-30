@@ -182,7 +182,7 @@
     "formDescription": "سنعود إليك في أقرب وقت ممكن.",
     "directTitle": "اتصال مباشر",
     "directDescription": " للاستفسارات الفورية.",
-    "email": "البريد الإلكتروني",
+    "email": "Info@xfuse.online",
     "whatsapp": "واتساب",
     "whatsappDesc": "تحدث مع فريقنا",
     "nameLabel": "الاسم",
@@ -192,5 +192,17 @@
     "messageLabel": "رسالتك",
     "messagePlaceholder": "كيف يمكننا مساعدتك؟",
     "sendButton": "إرسال عبر واتساب"
+  },
+  "footer": {
+    "tagline": "نبني تجارب رقمية تنمي أعمالك.",
+    "navigateTitle": "تنقل",
+    "homeLink": "الرئيسية",
+    "aboutLink": "من نحن",
+    "servicesLink": "خدماتنا",
+    "contactLink": "تواصل معنا",
+    "contactTitle": "تواصل",
+    "emailLink": "بريد إلكتروني",
+    "whatsappLink": "واتساب",
+    "copyright": "© {year} Sivex. جميع الحقوق محفوظة."
   }
 }
