@@ -129,37 +129,37 @@ export const portfolioProjects = [
   {
     titleKey: "project1.title",
     department: "Studio",
-    departmentKey: "departments.studioTitle",
+    departmentKey: "studioTitle",
     imageId: "portfolio1"
   },
   {
     titleKey: "project2.title",
     department: "Studio",
-    departmentKey: "departments.studioTitle",
+    departmentKey: "studioTitle",
     imageId: "portfolio2"
   },
   {
     titleKey: "project3.title",
     department: "Marketing",
-    departmentKey: "departments.marketingTitle",
+    departmentKey: "marketingTitle",
     imageId: "portfolio3"
   },
   {
     titleKey: "project4.title",
     department: "Marketing",
-    departmentKey: "departments.marketingTitle",
+    departmentKey: "marketingTitle",
     imageId: "portfolio4"
   },
   {
     titleKey: "project5.title",
     department: "CVEEEZ",
-    departmentKey: "departments.cveeezTitle",
+    departmentKey: "cveeezTitle",
     imageId: "portfolio5"
   },
   {
     titleKey: "project6.title",
     department: "CVEEEZ",
-    departmentKey: "departments.cveeezTitle",
+    departmentKey: "cveeezTitle",
     imageId: "portfolio6"
   }
 ];

@@ -46,6 +46,7 @@ const getDepartmentStyle = (department: string) => {
 
 export default function Portfolio() {
   const t = useTranslations('portfolio');
+  const tDept = useTranslations('departments');
 
   return (
     <AnimatedSection id="portfolio">
@@ -87,7 +88,7 @@ export default function Portfolio() {
                     </div>
                     <div className="absolute bottom-0 left-0 p-6">
                        <Badge className={cn("mb-2 border", getDepartmentStyle(project.department))}>
-                          {t(project.departmentKey)}
+                          {tDept(project.departmentKey)}
                        </Badge>
                        <h3 className="font-headline text-xl font-bold text-white">
                          {t(project.titleKey)}
