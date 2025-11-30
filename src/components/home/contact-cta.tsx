@@ -1,3 +1,5 @@
+"use client";
+
 import { Mail, MessageSquare } from 'lucide-react';
 import { AnimatedSection } from '@/components/shared/animated-section';
 import { ContactForm } from '@/components/contact/contact-form';
