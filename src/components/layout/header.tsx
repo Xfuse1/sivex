@@ -18,7 +18,7 @@ export default function Header() {
 
   const navLinks = [
     { href: '/', label: t('home') },
-    { href: '/about', label: t('about') },
+    { href: '/#about', label: t('about') },
     { href: '/#services', label: t('services') },
     { href: '/#why-sivex', label: t('whyXfuse') },
     { href: '/#contact', label: t('contact') },
