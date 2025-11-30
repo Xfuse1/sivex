@@ -1,3 +1,4 @@
+"use client";
 import Image from 'next/image';
 import { Check, Code, GitBranch, Zap } from 'lucide-react';
 
