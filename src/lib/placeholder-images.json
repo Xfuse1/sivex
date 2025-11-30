@@ -20,9 +20,9 @@
     },
     {
       "id": "portfolio2",
-      "description": "Social media campaign graphic",
-      "imageUrl": "https://images.unsplash.com/photo-1724862936518-ae7fcfc052c1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzb2NpYWwlMjBtZWRpYXxlbnwwfHx8fDE3NjQzMTc1MjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "social media"
+      "description": "SaaS dashboard for data analytics",
+      "imageUrl": "https://i.postimg.cc/wjtgphRQ/swrh-aldash-bwrd.jpg",
+      "imageHint": "dashboard analytics"
     },
     {
       "id": "portfolio3",
