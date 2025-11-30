@@ -11,56 +11,58 @@ export default function ContactCta() {
   const t = useTranslations('contact');
   const whatsappUrl = "https://wa.me/201508557715?text=Hello%2C%20I'd%20like%20to%20chat%20about%20your%20services.";
   return (
-    <AnimatedSection>
-      <div className="container mx-auto max-w-6xl text-center">
-        <div className="">
-          <h1 className="font-headline text-4xl font-bold md:text-6xl">{t('title')}</h1>
-          <p className="mt-6 text-lg text-muted-foreground">
-            {t('subtitle')}
-          </p>
-        </div>
+    <section id="contact">
+      <AnimatedSection>
+        <div className="container mx-auto max-w-6xl text-center">
+          <div className="">
+            <h1 className="font-headline text-4xl font-bold md:text-6xl">{t('title')}</h1>
+            <p className="mt-6 text-lg text-muted-foreground">
+              {t('subtitle')}
+            </p>
+          </div>
 
-        <div className="mx-auto mt-16 grid max-w-4xl grid-cols-1 gap-12 md:grid-cols-2">
-          <Card>
-            <CardHeader className="text-left">
-              <CardTitle>{t('formTitle')}</CardTitle>
-              <CardDescription>{t('formDescription')}</CardDescription>
-            </CardHeader>
-            <CardContent>
-              <ContactForm />
-            </CardContent>
-          </Card>
-
-          <div className="flex flex-col gap-8">
+          <div className="mx-auto mt-16 grid max-w-4xl grid-cols-1 gap-12 md:grid-cols-2">
             <Card>
               <CardHeader className="text-left">
-                <CardTitle>{t('directTitle')}</CardTitle>
-                <CardDescription>{t('directDescription')}</CardDescription>
+                <CardTitle>{t('formTitle')}</CardTitle>
+                <CardDescription>{t('formDescription')}</CardDescription>
               </CardHeader>
-              <CardContent className="space-y-4">
-                 <Button asChild variant="outline" className="w-full justify-start text-left">
-                  <a href="mailto:hello@xfuse.com">
-                    <Mail className="mr-3 h-5 w-5 text-primary" />
-                    <div>
-                        <p className="font-semibold">{t('email')}</p>
-                        <p className="text-sm text-muted-foreground">hello@xfuse.com</p>
-                    </div>
-                  </a>
-                </Button>
-                <Button asChild variant="outline" className="w-full justify-start text-left">
-                  <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
-                    <MessageSquare className="mr-3 h-5 w-5 text-primary" />
-                     <div>
-                        <p className="font-semibold">{t('whatsapp')}</p>
-                        <p className="text-sm text-muted-foreground">{t('whatsappDesc')}</p>
-                    </div>
-                  </a>
-                </Button>
+              <CardContent>
+                <ContactForm />
               </CardContent>
             </Card>
+
+            <div className="flex flex-col gap-8">
+              <Card>
+                <CardHeader className="text-left">
+                  <CardTitle>{t('directTitle')}</CardTitle>
+                  <CardDescription>{t('directDescription')}</CardDescription>
+                </CardHeader>
+                <CardContent className="space-y-4">
+                  <Button asChild variant="outline" className="w-full justify-start text-left">
+                    <a href="mailto:hello@xfuse.com">
+                      <Mail className="mr-3 h-5 w-5 text-primary" />
+                      <div>
+                          <p className="font-semibold">{t('email')}</p>
+                          <p className="text-sm text-muted-foreground">hello@xfuse.com</p>
+                      </div>
+                    </a>
+                  </Button>
+                  <Button asChild variant="outline" className="w-full justify-start text-left">
+                    <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
+                      <MessageSquare className="mr-3 h-5 w-5 text-primary" />
+                      <div>
+                          <p className="font-semibold">{t('whatsapp')}</p>
+                          <p className="text-sm text-muted-foreground">{t('whatsappDesc')}</p>
+                      </div>
+                    </a>
+                  </Button>
+                </CardContent>
+              </Card>
+            </div>
           </div>
         </div>
-      </div>
-    </AnimatedSection>
+      </AnimatedSection>
+    </section>
   );
 }

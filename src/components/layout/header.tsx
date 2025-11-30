@@ -21,7 +21,7 @@ export default function Header() {
     { href: '/about', label: t('about') },
     { href: '/services', label: t('services') },
     { href: '/#why-xfuse', label: t('whyXfuse') },
-    { href: '/contact', label: t('contact') },
+    { href: '/#contact', label: t('contact') },
   ];
 
   return (
@@ -41,7 +41,7 @@ export default function Header() {
         <div className="hidden items-center gap-2 md:flex">
           <LanguageToggle />
           <Button asChild>
-            <Link href="/contact">{t('cta')}</Link>
+            <Link href="/#contact">{t('cta')}</Link>
           </Button>
         </div>
 
@@ -62,7 +62,7 @@ export default function Header() {
           </nav>
           
           <Button asChild>
-            <Link href="/contact" onClick={() => setIsOpen(false)}>{t('cta')}</Link>
+            <Link href="/#contact" onClick={() => setIsOpen(false)}>{t('cta')}</Link>
           </Button>
         </div>
       )}
