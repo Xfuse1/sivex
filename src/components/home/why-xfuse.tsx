@@ -70,7 +70,7 @@ export default function WhyXfuse() {
         <h2 className="mb-4 font-headline text-3xl font-bold md:text-4xl">
           {t('title')}
         </h2>
-        <p className="mx-auto mb-12 max-w-2xl text-lg text-muted-foreground">
+        <p className="mx-auto mb-12 max-w-2xl text-lg text-foreground">
           {t('subtitle')}
         </p>
 
