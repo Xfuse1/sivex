@@ -41,8 +41,8 @@ export default function ContactCta() {
                 <CardContent className="space-y-4">
                   <Button asChild variant="outline" className="w-full justify-start text-left">
                     <a href="mailto:Info@xfuse.online">
-                      <Mail className="mr-3 h-5 w-5 text-primary" />
-                      <div>
+                      <Mail className="mr-4 h-5 w-5 text-primary" />
+                      <div className="space-y-1">
                           <p className="font-semibold">{t('email')}</p>
                           <p className="text-sm text-muted-foreground">Info@xfuse.online</p>
                       </div>
