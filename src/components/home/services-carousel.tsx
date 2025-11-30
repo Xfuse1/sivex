@@ -150,7 +150,7 @@ export default function ServicesTabs() {
                     <h2 className="font-headline text-3xl font-bold md:text-4xl">
                         {t('title')}
                     </h2>
-                    <p className="mx-auto mt-4 max-w-2xl text-lg text-muted-foreground">
+                    <p className="mx-auto mt-4 max-w-2xl text-lg text-foreground">
                         {t('subtitle')}
                     </p>
                 </div>
