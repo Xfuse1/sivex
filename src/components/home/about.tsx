@@ -55,9 +55,8 @@ export default function About() {
     <AnimatedSection id="about">
       <div className="container mx-auto max-w-6xl text-center">
         <div className="mb-12">
-          <Badge variant="outline" className="px-4 py-2 text-base">{t('badge')}</Badge>
-          <h2 className="mt-4 font-headline text-3xl font-bold md:text-4xl">
-            {t('title')}
+          <h2 className="font-headline text-3xl font-bold md:text-4xl">
+            {t('badge')}
           </h2>
           <p className="mx-auto mt-4 max-w-3xl text-lg text-foreground">
             {t('subtitle1')}
