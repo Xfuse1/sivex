@@ -20,6 +20,7 @@ export default function Header() {
     { href: '/', label: t('home') },
     { href: '/#about', label: t('about') },
     { href: '/#services', label: t('services') },
+    { href: '/#portfolio', label: t('portfolio') },
     { href: '/#why-sivex', label: t('whyXfuse') },
     { href: '/#contact', label: t('contact') },
   ];
