@@ -86,7 +86,7 @@ const BlurText = ({
 
   return (
     <p ref={ref} className={className} style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center' }}>
-      {elements.map((segment, index) => {
+      {inView && elements.map((segment, index) => {
         const animateKeyframes = buildKeyframes(fromSnapshot, toSnapshots);
         
         const spanTransition: any = {
@@ -101,7 +101,7 @@ const BlurText = ({
             className="inline-block will-change-[transform,filter,opacity]"
             key={index}
             initial={fromSnapshot}
-            animate={inView ? animateKeyframes : fromSnapshot}
+            animate={animateKeyframes}
             transition={spanTransition}
             onAnimationComplete={index === elements.length - 1 ? onAnimationComplete : undefined}
           >
