@@ -127,37 +127,37 @@ export const testimonials = [
 
 export const portfolioProjects = [
   {
-    titleKey: "portfolio.project1.title",
+    titleKey: "project1.title",
     department: "Studio",
     departmentKey: "departments.studioTitle",
     imageId: "portfolio1"
   },
   {
-    titleKey: "portfolio.project2.title",
+    titleKey: "project2.title",
     department: "Studio",
     departmentKey: "departments.studioTitle",
     imageId: "portfolio2"
   },
   {
-    titleKey: "portfolio.project3.title",
+    titleKey: "project3.title",
     department: "Marketing",
     departmentKey: "departments.marketingTitle",
     imageId: "portfolio3"
   },
   {
-    titleKey: "portfolio.project4.title",
+    titleKey: "project4.title",
     department: "Marketing",
     departmentKey: "departments.marketingTitle",
     imageId: "portfolio4"
   },
   {
-    titleKey: "portfolio.project5.title",
+    titleKey: "project5.title",
     department: "CVEEEZ",
     departmentKey: "departments.cveeezTitle",
     imageId: "portfolio5"
   },
   {
-    titleKey: "portfolio.project6.title",
+    titleKey: "project6.title",
     department: "CVEEEZ",
     departmentKey: "departments.cveeezTitle",
     imageId: "portfolio6"
