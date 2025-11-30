@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Bot, Mail, MessageSquare } from 'lucide-react';
+import { Mail, MessageSquare, Facebook, Twitter, Linkedin } from 'lucide-react';
 import Image from 'next/image';
 
 export default function Footer() {
@@ -49,10 +49,17 @@ export default function Footer() {
                  <MessageSquare className="h-4 w-4 icon-animate" />
                  <span>WhatsApp</span>
               </a>
-               <a href="#" className="flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-primary">
-                 <Bot className="h-4 w-4 icon-animate" />
-                 <span>Social</span>
-              </a>
+               <div className="flex items-center gap-4">
+                 <a href="#" className="text-muted-foreground transition-colors hover:text-primary">
+                   <Facebook className="h-5 w-5 icon-animate" />
+                 </a>
+                 <a href="#" className="text-muted-foreground transition-colors hover:text-primary">
+                   <Twitter className="h-5 w-5 icon-animate" />
+                 </a>
+                 <a href="#" className="text-muted-foreground transition-colors hover:text-primary">
+                   <Linkedin className="h-5 w-5 icon-animate" />
+                 </a>
+              </div>
             </div>
           </div>
         </div>
