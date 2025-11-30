@@ -54,7 +54,7 @@ export default function Footer() {
                  <span>{t('whatsappLink')}</span>
               </a>
                <div className="flex items-center gap-4">
-                 <a href="#" className="text-muted-foreground transition-colors hover:text-primary">
+                 <a href="https://www.facebook.com/XFuse1" target="_blank" rel="noopener noreferrer" className="text-muted-foreground transition-colors hover:text-primary">
                    <Facebook className="h-5 w-5 icon-animate" />
                  </a>
                  <a href="#" className="text-muted-foreground transition-colors hover:text-primary">
