@@ -39,7 +39,7 @@ export default function ContactCta() {
                   <CardDescription>{t('directDescription')}</CardDescription>
                 </CardHeader>
                 <CardContent className="space-y-4">
-                  <Button asChild variant="outline" className="w-full justify-start text-left">
+                  <Button asChild variant="outline" className="w-full justify-start text-left h-auto p-4">
                     <a href="mailto:Info@xfuse.online">
                       <Mail className="mr-4 h-5 w-5 text-primary" />
                       <div className="space-y-1">
