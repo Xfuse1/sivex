@@ -1,9 +1,12 @@
+import dynamic from 'next/dynamic';
+
 import ContactCta from '@/components/home/contact-cta';
 import DepartmentCards from '@/components/home/department-cards';
 import ClientHero from '@/components/home/client-hero';
-import ServicesCarousel from '@/components/home/services-carousel';
-import About from '@/components/home/about';
-import WhyXfuse from '@/components/home/why-xfuse';
+
+const About = dynamic(() => import('@/components/home/about'));
+const WhyXfuse = dynamic(() => import('@/components/home/why-xfuse'));
+const ServicesCarousel = dynamic(() => import('@/components/home/services-carousel'));
 
 export default function Home() {
   return (
