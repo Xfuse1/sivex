@@ -14,6 +14,7 @@ const borderColors = [
   'hsl(var(--primary))',
   'hsl(var(--accent))',
   'hsl(var(--chart-3))',
+  'hsl(var(--chart-4))',
 ];
 
 export default function DepartmentCards() {
@@ -22,12 +23,13 @@ export default function DepartmentCards() {
     { name: t('studioTitle'), description: t('studioDescription'), link: 'https://studio--studio-6644269024-634e3.us-central1.hosted.app/', external: true },
     { name: t('marketingTitle'), description: t('marketingDescription'), link: 'https://studio--studio-6894814091-643ca.us-central1.hosted.app/', external: true },
     { name: t('cveeezTitle'), description: t('cveeezDescription'), link: 'https://cveeez01.vercel.app/', external: true },
+    { name: t('homeStylistTitle'), description: t('homeStylistDescription'), link: 'https://homestylist-d3c69.web.app/', external: true },
   ];
 
   return (
     <AnimatedSection className="bg-secondary/20">
-      <div className="container mx-auto max-w-6xl text-center">
-        <div className="mx-auto grid grid-cols-1 gap-8 md:grid-cols-3 place-items-center">
+      <div className="container mx-auto max-w-7xl text-center">
+        <div className="mx-auto grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4 place-items-center">
           {depts.map((dept, index) => {
             const color = borderColors[index % borderColors.length];
             const isAccent = color.includes('accent');
@@ -51,7 +53,7 @@ export default function DepartmentCards() {
                 >
                   <Card className="flex h-full transform-gpu flex-col transition-all duration-300 text-left">
                     <CardHeader>
-                      <CardTitle className="font-headline text-2xl">{dept.name}</CardTitle>
+                      <CardTitle className="font-headline text-xl">{dept.name}</CardTitle>
                       <CardDescription>{dept.description}</CardDescription>
                     </CardHeader>
                     <CardContent className="flex-grow" />
