@@ -164,7 +164,7 @@
       "title": "Dashboard for Data Analytics"
     },
     "project3": {
-      "title": "Sushi House: Fresh sushi for dine-in, takeaway, or delivery."
+      "title": "Sushi House: Fresh sushi for dine-in, pick-up, or delivery."
     },
     "project4": {
       "title": "Brand Launch Strategy for a Fintech App"
@@ -207,3 +207,5 @@
     "copyright": "© {year} Sivex. All rights reserved."
   }
 }
+
+    
