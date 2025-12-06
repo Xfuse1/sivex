@@ -54,7 +54,6 @@ const cveeezServices = [
     { icon: Linkedin, titleKey: 'linkedin.title', descriptionKey: 'linkedin.description' },
     { icon: Briefcase, titleKey: 'careerConsult.title', descriptionKey: 'careerConsult.description' },
     { icon: Mic, titleKey: 'interviewCoach.title', descriptionKey: 'interviewCoach.description' },
-    { icon: Sparkles, titleKey: 'portfolio.title', descriptionKey: 'portfolio.description' },
 ];
 
 export const allServices = {
