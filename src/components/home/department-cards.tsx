@@ -24,7 +24,7 @@ export default function DepartmentCards() {
     { name: t('studioTitle'), description: t('studioDescription'), link: 'https://studio--studio-6644269024-634e3.us-central1.hosted.app/', external: true },
     { name: t('marketingTitle'), description: t('marketingDescription'), link: 'https://studio--studio-6894814091-643ca.us-central1.hosted.app/', external: true },
     { name: t('cveeezTitle'), description: t('cveeezDescription'), link: 'https://cveeez01.vercel.app/', external: true },
-    { name: t('homeStylistTitle'), description: t('homeStylistDescription'), link: 'https://homestylist-d3c69.web.app/', external: true, image: 'https://i.postimg.cc/KzxGHdhM/مكه.jpg' },
+    { name: t('homeStylistTitle'), description: t('homeStylistDescription'), link: 'https://homestylist-d3c69.web.app/', external: true },
   ];
 
   return (
@@ -53,10 +53,10 @@ export default function DepartmentCards() {
                   style={{ borderRadius: 'var(--radius)' }}
                 >
                   <Card className="flex h-full transform-gpu flex-col transition-all duration-300 text-left overflow-hidden">
-                    {dept.image && (
+                    {'image' in dept && dept.image && (
                       <div className="relative aspect-video w-full">
                         <Image
-                          src={dept.image}
+                          src={dept.image as string}
                           alt={dept.name}
                           fill
                           className="object-cover"
