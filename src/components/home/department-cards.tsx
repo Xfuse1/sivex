@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
 import { useTranslations } from 'next-intl';
+import Image from 'next/image';
 
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { AnimatedSection } from '@/components/shared/animated-section';
@@ -23,7 +24,7 @@ export default function DepartmentCards() {
     { name: t('studioTitle'), description: t('studioDescription'), link: 'https://studio--studio-6644269024-634e3.us-central1.hosted.app/', external: true },
     { name: t('marketingTitle'), description: t('marketingDescription'), link: 'https://studio--studio-6894814091-643ca.us-central1.hosted.app/', external: true },
     { name: t('cveeezTitle'), description: t('cveeezDescription'), link: 'https://cveeez01.vercel.app/', external: true },
-    { name: t('homeStylistTitle'), description: t('homeStylistDescription'), link: 'https://homestylist-d3c69.web.app/', external: true },
+    { name: t('homeStylistTitle'), description: t('homeStylistDescription'), link: 'https://homestylist-d3c69.web.app/', external: true, image: 'https://i.postimg.cc/KzxGHdhM/مكه.jpg' },
   ];
 
   return (
@@ -51,7 +52,17 @@ export default function DepartmentCards() {
                   thickness={1.5}
                   style={{ borderRadius: 'var(--radius)' }}
                 >
-                  <Card className="flex h-full transform-gpu flex-col transition-all duration-300 text-left">
+                  <Card className="flex h-full transform-gpu flex-col transition-all duration-300 text-left overflow-hidden">
+                    {dept.image && (
+                      <div className="relative aspect-video w-full">
+                        <Image
+                          src={dept.image}
+                          alt={dept.name}
+                          fill
+                          className="object-cover"
+                        />
+                      </div>
+                    )}
                     <CardHeader>
                       <CardTitle className="font-headline text-xl">{dept.name}</CardTitle>
                       <CardDescription>{dept.description}</CardDescription>
