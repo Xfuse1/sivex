@@ -31,7 +31,7 @@ const cardVariants = {
 
 const ServiceCarousel = ({ services, color, id }: { services: any[], color: string, id: string }) => {
   const t = useTranslations('services');
-  const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true, align: 'start' });
+  const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true, align: 'center' });
   const [canScrollPrev, setCanScrollPrev] = useState(false);
   const [canScrollNext, setCanScrollNext] = useState(false);
 
@@ -53,7 +53,7 @@ const ServiceCarousel = ({ services, color, id }: { services: any[], color: stri
 
   return (
     <div className="relative">
-      <div className="overflow-hidden" ref={emblaRef}>
+      <div className="overflow-hidden mx-12" ref={emblaRef}>
         <div className="flex -ml-4">
           {services.map((service, index) => (
             <motion.div
@@ -97,7 +97,7 @@ const ServiceCarousel = ({ services, color, id }: { services: any[], color: stri
        <Button
           variant="outline"
           size="icon"
-          className="absolute left-2 top-1/2 -translate-y-1/2 h-10 w-10 rounded-full md:left-4 z-10 flex"
+          className="absolute left-0 top-1/2 -translate-y-1/2 h-10 w-10 rounded-full z-10 flex"
           onClick={scrollPrev}
           disabled={!canScrollPrev}
         >
@@ -107,7 +107,7 @@ const ServiceCarousel = ({ services, color, id }: { services: any[], color: stri
         <Button
           variant="outline"
           size="icon"
-          className="absolute right-2 top-1/2 -translate-y-1/2 h-10 w-10 rounded-full md:right-4 z-10 flex"
+          className="absolute right-0 top-1/2 -translate-y-1/2 h-10 w-10 rounded-full z-10 flex"
           onClick={scrollNext}
           disabled={!canScrollNext}
         >
