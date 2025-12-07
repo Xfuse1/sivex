@@ -31,7 +31,7 @@ const cardVariants = {
 
 const ServiceCarousel = ({ services, color, id }: { services: any[], color: string, id: string }) => {
   const t = useTranslations('services');
-  const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true, align: 'center' });
+  const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true, align: 'start' });
   const [canScrollPrev, setCanScrollPrev] = useState(false);
   const [canScrollNext, setCanScrollNext] = useState(false);
 
