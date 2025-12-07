@@ -24,7 +24,7 @@ export default function DepartmentCards() {
     { name: t('studioTitle'), description: t('studioDescription'), link: 'https://studio--studio-6644269024-634e3.us-central1.hosted.app/', external: true },
     { name: t('marketingTitle'), description: t('marketingDescription'), link: 'https://studio--studio-6894814091-643ca.us-central1.hosted.app/', external: true },
     { name: t('cveeezTitle'), description: t('cveeezDescription'), link: 'https://cveeez01.vercel.app/', external: true },
-    { name: t('homeStylistTitle'), description: t('homeStylistDescription'), link: 'https://homestylist-d3c69.web.app/', external: true },
+    { name: t('homeStylistTitle'), description: t('homeStylistDescription'), link: 'https://homestyle-sigma.vercel.app/', external: true },
   ];
 
   return (
